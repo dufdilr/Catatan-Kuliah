@@ -45,7 +45,7 @@ jobs:
         run: |
           rm -rf site/content && mkdir site/content
           rsync -a --exclude='.git' --exclude='.github' --exclude='.obsidian' --exclude='.trash' vault/ site/content/
-          cp vault/.github/quartz/index.md site/content/index.md
+          mv "site/content/Daftar Isi.md" site/content/index.md
 
       - name: Build site
         working-directory: site
