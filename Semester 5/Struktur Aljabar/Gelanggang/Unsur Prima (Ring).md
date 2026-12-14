@@ -6,7 +6,7 @@ Misalkan ($R, +, \cdot$) suatu gelanggang komutatif dengan unit. Elemen $p$ dise
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Unit]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Keterbagian (Ring)]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Unsur Unit (Ring)]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Unit]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Keterbagian (Ring)]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Unsur Unit (Ring)]]

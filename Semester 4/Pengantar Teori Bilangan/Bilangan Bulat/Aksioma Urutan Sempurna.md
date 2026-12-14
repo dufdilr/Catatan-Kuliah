@@ -5,5 +5,5 @@ Aksioma ini biasa disebut sebagai **Well-Ordering Principle**
 
 ***
 ## Definition Used
-* [[Buat Backup/Prerquested/Bilangan Asli]]
+* [[Prerquested/Bilangan Asli]]
 

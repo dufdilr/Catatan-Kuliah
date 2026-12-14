@@ -20,6 +20,6 @@ Berdasarkan hipotesa maka untuk setiap indeks $i$ berlaku $v_i - v_i' = \mathbf{
 
 ***
 ## Definition Used 
- * [[Ruang Vektor]]
- * [[Jumlah Subruang]]
- * [[Jumlah Langsung Subruang]]
+ * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
+ * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Jumlah Subruang]]
+ * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Jumlah Langsung Subruang]]

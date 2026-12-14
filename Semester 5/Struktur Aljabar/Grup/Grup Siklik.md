@@ -11,6 +11,6 @@ $$
 
 ## Definition Used
 
-* [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Grup]]
+* [[Semester 5/Struktur Aljabar/Grup/Grup]]
 
-* [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Subgrup Terbangun]]
+* [[Semester 5/Struktur Aljabar/Grup/Subgrup Terbangun]]

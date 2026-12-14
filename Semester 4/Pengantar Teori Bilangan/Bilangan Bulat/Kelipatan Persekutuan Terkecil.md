@@ -7,5 +7,5 @@ Misalkan $a, b \in \mathbb{Z}$. Suatu bilangan asli $c$ dikatakan **Kelipatan Pe
 ***
 
 ## Definition Used 
- * [[Buat Backup/Prerquested/Bilangan Asli]]
- * [[Buat Backup/Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Keterbagian]]
+ * [[Prerquested/Bilangan Asli]]
+ * [[Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Keterbagian]]

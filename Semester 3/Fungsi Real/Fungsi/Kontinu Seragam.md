@@ -5,6 +5,6 @@ $$\forall \varepsilon >0, \ \exists \delta>0, \text{ sehingga } \forall x, y \in
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Buat Backup/Prerquested/Relasi dan Fungsi/Fungsi]]
- * [[Buat Backup/Semester 3/Fungsi Real/Fungsi/Fungsi Kontinu]]
+ * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
+ * [[Prerquested/Relasi dan Fungsi/Fungsi]]
+ * [[Semester 3/Fungsi Real/Fungsi/Fungsi Kontinu]]

@@ -26,6 +26,6 @@ Terbukti $f$ kontinu.
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Buat Backup/Semester 3/Fungsi Real/Fungsi/Barisan Fungsi Konvergen Seragam]]
- * [[Buat Backup/Semester 3/Fungsi Real/Fungsi/Fungsi Kontinu]]
+ * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
+ * [[Semester 3/Fungsi Real/Fungsi/Barisan Fungsi Konvergen Seragam]]
+ * [[Semester 3/Fungsi Real/Fungsi/Fungsi Kontinu]]

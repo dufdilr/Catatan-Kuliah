@@ -12,4 +12,4 @@ $$
 ***
 
 ## Definition Used
-* [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Unit]]
+* [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Unit]]

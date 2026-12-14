@@ -7,7 +7,7 @@ $$
 
 ***
 ## Definition Used 
- * [[Buat Backup/Prerquested/Naive Set/Himpunan]]
- * [[Buat Backup/Prerquested/Relasi dan Fungsi/Fungsi Bijektif]]
- * [[Buat Backup/Prerquested/Bilangan Asli]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Grup Permutasi/Permutasi-n]]
+ * [[Prerquested/Naive Set/Himpunan]]
+ * [[Prerquested/Relasi dan Fungsi/Fungsi Bijektif]]
+ * [[Prerquested/Bilangan Asli]]
+ * [[Semester 5/Struktur Aljabar/Grup/Grup Permutasi/Permutasi-n]]

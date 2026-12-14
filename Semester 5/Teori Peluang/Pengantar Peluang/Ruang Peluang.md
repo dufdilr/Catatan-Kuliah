@@ -4,7 +4,7 @@ Misalkan $S$ ruang sampel tak-kosong, $\mathcal{A}$ adalah lapangan-$\sigma$ dar
 
 ***
 ## Definition Used
-* [[Buat Backup/Prerquested/Naive Set/Himpunan]]
-* [[Buat Backup/Semester 5/Teori Peluang/Pengantar Peluang/Eksperimen Acak dan Ruang Sampel]]
-* [[Buat Backup/Semester 5/Teori Peluang/Pengantar Peluang/Aljabar Sigma]]
-* [[Buat Backup/Semester 5/Teori Peluang/Pengantar Peluang/Aksioma Peluang]]
+* [[Prerquested/Naive Set/Himpunan]]
+* [[Semester 5/Teori Peluang/Pengantar Peluang/Eksperimen Acak dan Ruang Sampel]]
+* [[Semester 5/Teori Peluang/Pengantar Peluang/Aljabar Sigma]]
+* [[Semester 5/Teori Peluang/Pengantar Peluang/Aksioma Peluang]]

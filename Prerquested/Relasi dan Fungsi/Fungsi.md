@@ -8,6 +8,6 @@ Secara notasi, jika $(a, b) \in f$ dituliskan $f(a) = b$.
 
 ***
 ## Definition Used:
-* [[Buat Backup/Prerquested/Naive Set/Himpunan]]
-* [[Buat Backup/Prerquested/Relasi dan Fungsi/Relasi]]
-* [[Buat Backup/Prerquested/Relasi dan Fungsi/Perkalian Kartesian]]
+* [[Prerquested/Naive Set/Himpunan]]
+* [[Prerquested/Relasi dan Fungsi/Relasi]]
+* [[Prerquested/Relasi dan Fungsi/Perkalian Kartesian]]

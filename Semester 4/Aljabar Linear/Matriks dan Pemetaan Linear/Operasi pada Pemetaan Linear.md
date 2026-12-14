@@ -27,6 +27,6 @@ Terbukti bahwa $S+T, \ \alpha T \in \mathcal{L}(V, W)$. Maka kedua operasi terse
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
- * [[Buat Backup/Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Pemetaan Linear]]
- * [[Buat Backup/Prerquested/Relasi dan Fungsi/Operasi]]
+ * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
+ * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Pemetaan Linear]]
+ * [[Prerquested/Relasi dan Fungsi/Operasi]]

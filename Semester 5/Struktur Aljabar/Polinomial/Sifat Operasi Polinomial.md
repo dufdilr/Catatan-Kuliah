@@ -177,5 +177,5 @@ Maka $f(x) \cdot 1(x) = f(x)$.
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Polinomial/Operasi Polinomial]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
+ * [[Semester 5/Struktur Aljabar/Polinomial/Operasi Polinomial]]

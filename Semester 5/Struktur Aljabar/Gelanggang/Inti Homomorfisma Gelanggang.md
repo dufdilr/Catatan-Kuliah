@@ -6,5 +6,5 @@ $$
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Homomorfisma (Ring)]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Homomorfisma (Ring)]]

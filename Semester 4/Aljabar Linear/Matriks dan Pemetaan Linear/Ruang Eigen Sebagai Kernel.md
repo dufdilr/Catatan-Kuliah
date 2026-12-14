@@ -24,7 +24,7 @@ $$
 $$
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
- * [[Buat Backup/Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Pemetaan Linear]]
- * [[Buat Backup/Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Ruang Eigen]]
- * [[Buat Backup/Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Range dan Kernel Pemetaan Linear]]
+ * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
+ * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Pemetaan Linear]]
+ * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Ruang Eigen]]
+ * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Range dan Kernel Pemetaan Linear]]

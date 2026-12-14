@@ -23,7 +23,7 @@ $$
 &= \sum_{k\mid n}\left( f(k) \sum_{d \mid \left( \frac{n}{k} \right)} \mu(d)\right)
 \end{align*}
 $$
-Berdasarkan [[Buat Backup/Semester 4/Pengantar Teori Bilangan/Fungsi Aritmatika/Summation Aritmatika dari Mobius|teorema]], berlaku
+Berdasarkan [[Semester 4/Pengantar Teori Bilangan/Fungsi Aritmatika/Summation Aritmatika dari Mobius|teorema]], berlaku
 $$
 \begin{align*}
 \sum_{d \mid \left( \frac{n}{k} \right)} \mu(d) = 
@@ -42,6 +42,6 @@ $$
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 4/Pengantar Teori Bilangan/Fungsi Aritmatika/Fungsi Mobius]]
- * [[Buat Backup/Semester 4/Pengantar Teori Bilangan/Fungsi Aritmatika/Fungsi Multiplikatif]]
- * [[Buat Backup/Semester 4/Pengantar Teori Bilangan/Fungsi Aritmatika/Fungsi Summation Aritmatika]]
+ * [[Semester 4/Pengantar Teori Bilangan/Fungsi Aritmatika/Fungsi Mobius]]
+ * [[Semester 4/Pengantar Teori Bilangan/Fungsi Aritmatika/Fungsi Multiplikatif]]
+ * [[Semester 4/Pengantar Teori Bilangan/Fungsi Aritmatika/Fungsi Summation Aritmatika]]

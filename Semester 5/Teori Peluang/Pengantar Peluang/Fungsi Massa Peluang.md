@@ -7,5 +7,5 @@ $$
 
 ***
 ## Definition Used
-* [[Buat Backup/Semester 5/Teori Peluang/Pengantar Peluang/Peubah Acak Diskrit]]
-* [[Buat Backup/Semester 5/Teori Peluang/Pengantar Peluang/Fungsi Peluang]]
+* [[Semester 5/Teori Peluang/Pengantar Peluang/Peubah Acak Diskrit]]
+* [[Semester 5/Teori Peluang/Pengantar Peluang/Fungsi Peluang]]

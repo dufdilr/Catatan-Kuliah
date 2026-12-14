@@ -30,4 +30,4 @@ Terbukti $b = c$
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Grup]]
+ * [[Semester 5/Struktur Aljabar/Grup/Grup]]

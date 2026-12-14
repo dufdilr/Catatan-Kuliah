@@ -36,21 +36,21 @@ K := \{ k \in R\  |\  k \text{ bukan unit} \}
 $$
 merupakan ideal. Akan ditunjukkan $R$ merupakan Ring Lokal. 
 
-Akan ditunjukkan $K$ adalah ideal maksimal. Andaikan $K$ bukan ideal maksimal. Maka, terdapat ideal sejati $M$ dengan $K \subsetneq M \subsetneq R$. Berarti terdapat $u \in M$ namun $u \not\in K$. Berarti $u$ adalah unit. Berdasarkan [[Final KOALA 2025#Klaim 1|Klaim 1]] maka $M = R$, kontradiksi dengan $M \neq R$. Berarti pengandaian salah. Terbukti $K$ adalah ideal maksimal.
+Akan ditunjukkan $K$ adalah ideal maksimal. Andaikan $K$ bukan ideal maksimal. Maka, terdapat ideal sejati $M$ dengan $K \subsetneq M \subsetneq R$. Berarti terdapat $u \in M$ namun $u \not\in K$. Berarti $u$ adalah unit. Berdasarkan [[Lomba dll/Koala/Final KOALA 2025#Klaim 1|Klaim 1]] maka $M = R$, kontradiksi dengan $M \neq R$. Berarti pengandaian salah. Terbukti $K$ adalah ideal maksimal.
 
-Lebih lanjut, akan ditunjukkan $K$ satu-satunya ideal maksimal di $R$. Misalkan $I$ adalah suatu ideal sejati di $R$. Andaikan terdapat $u \in I$ sehingga $u \not\in K$. Berarti $u$ adalah unit. Berdasarkan [[Final KOALA 2025#Klaim 1|Klaim 1]] maka $I = R$, kontradiksi dengan $I$ adalah ideal sejati dari $R$. Berarti pengandaian salah. Terbukti $K$ adalah satu-satunya ideal maksimal di $R$.
+Lebih lanjut, akan ditunjukkan $K$ satu-satunya ideal maksimal di $R$. Misalkan $I$ adalah suatu ideal sejati di $R$. Andaikan terdapat $u \in I$ sehingga $u \not\in K$. Berarti $u$ adalah unit. Berdasarkan [[Lomba dll/Koala/Final KOALA 2025#Klaim 1|Klaim 1]] maka $I = R$, kontradiksi dengan $I$ adalah ideal sejati dari $R$. Berarti pengandaian salah. Terbukti $K$ adalah satu-satunya ideal maksimal di $R$.
 
 Karena $R$ memiliki tepat satu ideal maksimal maka $R$ adalah ring lokal.
 
 ## Definition Used
 
-* [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
-* [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Lokal]]
-* [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Ideal (Ring)]]
-* [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Ideal Maksimal]]
-* [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
-* [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Unit]]
-* [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Unsur Unit (Ring)]]
+* [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
+* [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Lokal]]
+* [[Semester 5/Struktur Aljabar/Gelanggang/Ideal (Ring)]]
+* [[Semester 5/Struktur Aljabar/Gelanggang/Ideal Maksimal]]
+* [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
+* [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Unit]]
+* [[Semester 5/Struktur Aljabar/Gelanggang/Unsur Unit (Ring)]]
 
 
 
@@ -67,10 +67,10 @@ Diberikan grup $G$ dengan sifat $Z(\text{Aut}\left({G}\right))$ merupakan subgru
 
 ## Definition Used
 
-* [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Grup]]
-* [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Pusat Grup]]
-* [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Homomorfisma Grup/Isomorfisma (Grup)]]
-* [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Grup Permutasi/Grup Automorfisma]]
+* [[Semester 5/Struktur Aljabar/Grup/Grup]]
+* [[Semester 5/Struktur Aljabar/Grup/Pusat Grup]]
+* [[Semester 5/Struktur Aljabar/Grup/Homomorfisma Grup/Isomorfisma (Grup)]]
+* [[Semester 5/Struktur Aljabar/Grup/Grup Permutasi/Grup Automorfisma]]
 # No. 3
 
 ## Soal
@@ -84,7 +84,7 @@ Diberikan ruang vektor $V$ atas lapangan $F$ dan transformasi linear $T: V \to V
 
 ## Definition Used
 
-* [[Buat Backup/Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
+* [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
 
 # No. 4
 

@@ -6,4 +6,4 @@ Himpunan [[Bilangan Kompleks]] membentuk **lapangan**.
 ***
 ## Definition Used 
  * [[Bilangan Kompleks]]
- * [[Buat Backup/Semester 5 1/Struktur Aljabar/Lapangan/Lapangan]]
+ * [[Semester 5/Struktur Aljabar/Lapangan/Lapangan]]

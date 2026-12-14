@@ -1,6 +1,6 @@
 #Teorema 
 
-Misalkan $R$ suatu [[Buat Backup/Prerquested/Relasi dan Fungsi/Relasi Ekuivalen|relasi ekuivalen]] pada himpunan $A$. Himpunan kelas ekuivalen dari $R$ membentuk *partisi* dari $A$.
+Misalkan $R$ suatu [[Prerquested/Relasi dan Fungsi/Relasi Ekuivalen|relasi ekuivalen]] pada himpunan $A$. Himpunan kelas ekuivalen dari $R$ membentuk *partisi* dari $A$.
 
 ## Bukti
 
@@ -30,6 +30,6 @@ Berdasarkan definisi, maka terbukti $\mathcal{P}$ adalah partisi dari $A$.
 
 ***
 ## Definition Used
-* [[Buat Backup/Prerquested/Relasi dan Fungsi/Kelas Ekuivalen]]
-* [[Buat Backup/Prerquested/Naive Set/Partisi Himpunan]]
-* [[Buat Backup/Prerquested/Relasi dan Fungsi/Gabungan dan Irisan Kumpulan Himpunan]]
+* [[Prerquested/Relasi dan Fungsi/Kelas Ekuivalen]]
+* [[Prerquested/Naive Set/Partisi Himpunan]]
+* [[Prerquested/Relasi dan Fungsi/Gabungan dan Irisan Kumpulan Himpunan]]

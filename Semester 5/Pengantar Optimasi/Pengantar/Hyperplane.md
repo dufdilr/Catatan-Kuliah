@@ -9,4 +9,4 @@ Lebih lanjut, $\textbf{n}$ disebut sebagai **vektor normal** dari *hyperplane* $
 ***
 
 ## Definition Used
-* [[Buat Backup/Semester 3/Fungsi Real/Ruang Metrik/Ruang Hasil Kali Dalam]]
+* [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Hasil Kali Dalam]]

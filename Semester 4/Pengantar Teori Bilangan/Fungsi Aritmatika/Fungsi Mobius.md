@@ -11,4 +11,4 @@ $$
 
 ***
 ## Definition Used 
- * [[Buat Backup/Prerquested/Relasi dan Fungsi/Fungsi]]
+ * [[Prerquested/Relasi dan Fungsi/Fungsi]]

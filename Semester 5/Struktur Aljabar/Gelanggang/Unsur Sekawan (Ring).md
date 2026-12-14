@@ -6,6 +6,6 @@ untuk suatu $u$ unit dari $R$.
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Unit]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Unsur Unit (Ring)]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Unit]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Unsur Unit (Ring)]]

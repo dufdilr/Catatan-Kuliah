@@ -7,5 +7,5 @@ $$
 
 ***
 ## Definition Used
-* [[Buat Backup/Prerquested/Naive Set/Himpunan Berhingga]]
-* [[Buat Backup/Prerquested/Naive Set/Kardinalitas Himpunan]]
+* [[Prerquested/Naive Set/Himpunan Berhingga]]
+* [[Prerquested/Naive Set/Kardinalitas Himpunan]]

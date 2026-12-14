@@ -31,6 +31,6 @@ $$
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 5/Pengantar Analisis Real/Bilangan Real/Fungsi Terbatas]]
- * [[Buat Backup/Semester 5/Pengantar Analisis Real/Bilangan Real/Supremum]]
- * [[Buat Backup/Semester 5/Pengantar Analisis Real/Bilangan Real/Infimum]]
+ * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Fungsi Terbatas]]
+ * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Supremum]]
+ * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Infimum]]

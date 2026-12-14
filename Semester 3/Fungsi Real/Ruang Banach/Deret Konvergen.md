@@ -11,5 +11,5 @@ $$
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
- * [[Buat Backup/Semester 3/Fungsi Real/Barisan/Barisan Konvergen (Metrik)|Barisan Konvergen (Metrik)]]
+ * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
+ * [[Semester 3/Fungsi Real/Barisan/Barisan Konvergen (Metrik)|Barisan Konvergen (Metrik)]]

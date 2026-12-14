@@ -18,5 +18,5 @@ $$
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 5/Struktur Aljabar/Polinomial/Polinomial]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
+ * [[Semester 5/Struktur Aljabar/Polinomial/Polinomial]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]

@@ -6,7 +6,7 @@ $$\forall \varepsilon>0, \ \exists N \in \mathbb{N}\ \text{ sehingga }\ \forall 
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Buat Backup/Prerquested/Relasi dan Fungsi/Fungsi]]
- * [[Buat Backup/Semester 3/Fungsi Real/Barisan/Barisan Konvergen (Metrik)|Barisan Konvergen (Metrik)]]
- * [[Buat Backup/Semester 3/Fungsi Real/Fungsi/Barisan Fungsi Konvergen Titik Demi Titik]]
+ * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
+ * [[Prerquested/Relasi dan Fungsi/Fungsi]]
+ * [[Semester 3/Fungsi Real/Barisan/Barisan Konvergen (Metrik)|Barisan Konvergen (Metrik)]]
+ * [[Semester 3/Fungsi Real/Fungsi/Barisan Fungsi Konvergen Titik Demi Titik]]

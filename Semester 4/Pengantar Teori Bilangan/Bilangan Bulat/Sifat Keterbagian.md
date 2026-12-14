@@ -67,4 +67,4 @@ Jadi, terbukti bahwa **$m = \pm n$**.
 
 ***
 ## Definition used:
-* [[Buat Backup/Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Keterbagian]]
+* [[Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Keterbagian]]

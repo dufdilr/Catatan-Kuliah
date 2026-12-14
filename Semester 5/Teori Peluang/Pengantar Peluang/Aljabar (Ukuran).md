@@ -10,4 +10,4 @@ $$
 
 ***
 ## Definition Used:
-* [[Buat Backup/Prerquested/Naive Set/Himpunan]]
+* [[Prerquested/Naive Set/Himpunan]]

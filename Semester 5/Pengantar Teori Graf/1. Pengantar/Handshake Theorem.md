@@ -13,5 +13,5 @@ $$
 
 ***
 ## Definition Used
-* [[Buat Backup/Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
-* [[Buat Backup/Semester 5/Pengantar Teori Graf/1. Pengantar/Matriks Insidensi]]
+* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
+* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Matriks Insidensi]]

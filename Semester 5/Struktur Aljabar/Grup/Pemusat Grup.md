@@ -5,4 +5,4 @@ C_H(G) := \{ g \in G \ |\ \forall h \in H:\ gh = hg  \}
 $$
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Grup]]
+ * [[Semester 5/Struktur Aljabar/Grup/Grup]]

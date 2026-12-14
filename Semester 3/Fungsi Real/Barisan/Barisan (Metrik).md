@@ -4,5 +4,5 @@ Misalkan $X$ suatu himpunan tak-kosong. Suatu fungsi $a:\mathbb{N} \to X$ disebu
 
 ***
 ## Definition Used
-* [[Buat Backup/Prerquested/Naive Set/Himpunan]]
-* [[Buat Backup/Prerquested/Relasi dan Fungsi/Fungsi]]
+* [[Prerquested/Naive Set/Himpunan]]
+* [[Prerquested/Relasi dan Fungsi/Fungsi]]

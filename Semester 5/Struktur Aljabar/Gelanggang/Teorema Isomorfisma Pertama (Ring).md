@@ -7,7 +7,7 @@ $$
 ---
 ## Bukti
 
-Tulis $\mathrm{Inti}(f) = C$. Berdasarkan [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Inti Homomorfisma Sebagai Ideal|teorema]], maka $C$ membentuk ideal dari $A$. Artinya, $A/C$ terdefinisi dengan baik sebagai [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Hasil Bagi]]. Tinjau pemetaan
+Tulis $\mathrm{Inti}(f) = C$. Berdasarkan [[Semester 5/Struktur Aljabar/Gelanggang/Inti Homomorfisma Sebagai Ideal|teorema]], maka $C$ membentuk ideal dari $A$. Artinya, $A/C$ terdefinisi dengan baik sebagai [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Hasil Bagi]]. Tinjau pemetaan
 $$
 \phi:A/C \to f(A)
 $$
@@ -43,8 +43,8 @@ $$
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Homomorfisma (Ring)]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Isomorfisma (Ring)]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Inti Homomorfisma Gelanggang]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Hasil Bagi]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Koset Gelanggang]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Homomorfisma (Ring)]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Isomorfisma (Ring)]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Inti Homomorfisma Gelanggang]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Hasil Bagi]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Koset Gelanggang]]

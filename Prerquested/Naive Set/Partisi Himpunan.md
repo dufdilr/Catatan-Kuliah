@@ -12,6 +12,6 @@ $$
 
 ***
 ## Definition Used
-* [[Buat Backup/Prerquested/Naive Set/Himpunan]]
-* [[Buat Backup/Prerquested/Naive Set/Himpunan Saling Lepas]]
-* [[Buat Backup/Prerquested/Relasi dan Fungsi/Gabungan dan Irisan Kumpulan Himpunan]]
+* [[Prerquested/Naive Set/Himpunan]]
+* [[Prerquested/Naive Set/Himpunan Saling Lepas]]
+* [[Prerquested/Relasi dan Fungsi/Gabungan dan Irisan Kumpulan Himpunan]]

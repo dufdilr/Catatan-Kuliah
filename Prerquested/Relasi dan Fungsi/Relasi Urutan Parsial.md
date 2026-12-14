@@ -12,6 +12,6 @@ Himpunan $A$ dilengkapi dengan $R$ disebut sebagai **Himpunan Terurut Sebagian**
 
 ***
 ## Definition Used
-* [[Buat Backup/Prerquested/Relasi dan Fungsi/Relasi Refleksif]]
-* [[Buat Backup/Prerquested/Relasi dan Fungsi/Relasi Anti-Simetris]]
-* [[Buat Backup/Prerquested/Relasi dan Fungsi/Relasi Transitif]]
+* [[Prerquested/Relasi dan Fungsi/Relasi Refleksif]]
+* [[Prerquested/Relasi dan Fungsi/Relasi Anti-Simetris]]
+* [[Prerquested/Relasi dan Fungsi/Relasi Transitif]]

@@ -7,5 +7,5 @@ Misalkan $R_1, R_2$ gelanggang. Fungsi $f:R_1 \to R_2$ disebut **homomorfisma** 
 ---
 
 ## Definition Used 
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
- * [[Buat Backup/Prerquested/Relasi dan Fungsi/Fungsi]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
+ * [[Prerquested/Relasi dan Fungsi/Fungsi]]

@@ -22,5 +22,5 @@ $$
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
- * [[Buat Backup/Semester 5/Pengantar Teori Graf/1. Pengantar/Komponen Graf]]
+ * [[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
+ * [[Semester 5/Pengantar Teori Graf/1. Pengantar/Komponen Graf]]

@@ -7,5 +7,5 @@ $$
 
 ***
 ## Definition Used
-* [[Buat Backup/Prerquested/Naive Set/Himpunan]]
-* [[Buat Backup/Prerquested/Naive Set/Irisan Gabungan dan Komplemen Himpunan]]
+* [[Prerquested/Naive Set/Himpunan]]
+* [[Prerquested/Naive Set/Irisan Gabungan dan Komplemen Himpunan]]

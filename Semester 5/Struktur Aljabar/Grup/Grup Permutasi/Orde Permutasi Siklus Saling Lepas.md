@@ -18,7 +18,7 @@ $$
 ***
 
 ## Definition Used
-* [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Grup Permutasi/Grup Permutasi Sn]]
-* [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Grup Permutasi/Siklus Permutasi]]
-* [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Order Unsur Grup]]
-* [[Buat Backup/Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Kelipatan Persekutuan Terkecil]]
+* [[Semester 5/Struktur Aljabar/Grup/Grup Permutasi/Grup Permutasi Sn]]
+* [[Semester 5/Struktur Aljabar/Grup/Grup Permutasi/Siklus Permutasi]]
+* [[Semester 5/Struktur Aljabar/Grup/Order Unsur Grup]]
+* [[Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Kelipatan Persekutuan Terkecil]]

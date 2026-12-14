@@ -11,7 +11,7 @@ membentuk subgrup dari $A$.
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Grup]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Homomorfisma Grup/Automorfisma Grup]]
- * [[Buat Backup/Prerquested/Relasi dan Fungsi/Titik Tetap]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Grup/Subgrup]]
+ * [[Semester 5/Struktur Aljabar/Grup/Grup]]
+ * [[Semester 5/Struktur Aljabar/Grup/Homomorfisma Grup/Automorfisma Grup]]
+ * [[Prerquested/Relasi dan Fungsi/Titik Tetap]]
+ * [[Semester 5/Struktur Aljabar/Grup/Subgrup]]

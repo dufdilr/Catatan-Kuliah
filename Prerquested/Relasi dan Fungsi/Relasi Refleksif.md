@@ -9,4 +9,4 @@ $$
 
 ***
 ## Defintion Used
-* [[Buat Backup/Prerquested/Relasi dan Fungsi/Relasi]]
+* [[Prerquested/Relasi dan Fungsi/Relasi]]

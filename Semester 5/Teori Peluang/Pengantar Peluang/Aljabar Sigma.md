@@ -10,5 +10,5 @@ $$
 
 ***
 ## Definition Used:
-* [[Buat Backup/Prerquested/Naive Set/Himpunan]]
-* [[Buat Backup/Semester 5/Teori Peluang/Pengantar Peluang/Aljabar (Ukuran)]]
+* [[Prerquested/Naive Set/Himpunan]]
+* [[Semester 5/Teori Peluang/Pengantar Peluang/Aljabar (Ukuran)]]

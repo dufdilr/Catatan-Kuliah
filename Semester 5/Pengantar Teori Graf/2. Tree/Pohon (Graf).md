@@ -4,6 +4,6 @@ Graf $G(V, E, \phi)$ disebut **pohon/tree** jika graf tersebut *asiklik* dan *te
 
 ***
 ## Definition Used
-* [[Buat Backup/Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
-* [[Buat Backup/Semester 5/Pengantar Teori Graf/2. Tree/Graf Asiklik]]
-* [[Buat Backup/Semester 5/Pengantar Teori Graf/1. Pengantar/Graf Terhubung]]
+* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
+* [[Semester 5/Pengantar Teori Graf/2. Tree/Graf Asiklik]]
+* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf Terhubung]]

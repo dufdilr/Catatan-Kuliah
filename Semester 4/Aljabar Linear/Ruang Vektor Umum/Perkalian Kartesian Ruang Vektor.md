@@ -112,9 +112,9 @@ $$
 \end{align*}
 $$
 
-Karena memenuhi [[Ruang Vektor|Aksioma Ruang Vektor]] maka terbukti $W$ adalah ruang vektor atas lapangan $\mathbb{F}$.
+Karena memenuhi [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor|Aksioma Ruang Vektor]] maka terbukti $W$ adalah ruang vektor atas lapangan $\mathbb{F}$.
 
 ***
 ## Definition Used 
- * [[Ruang Vektor]]
- * [[Perkalian Kartesian]]
+ * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
+ * [[Prerquested/Relasi dan Fungsi/Perkalian Kartesian]]

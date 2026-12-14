@@ -33,8 +33,8 @@ Maka $y_n \to y$. Artinya setiap barisan cauchy di $Y$ konvergen. Terbukti bahwa
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Buat Backup/Semester 3/Fungsi Real/Ruang Lengkap/Ruang Metrik Lengkap]]
- * [[Buat Backup/Semester 3/Fungsi Real/Ruang Metrik/Himpunan Padat]]
- * [[Buat Backup/Semester 3/Fungsi Real/Barisan/Barisan Cauchy (Metrik)]]
- * [[Buat Backup/Semester 3/Fungsi Real/Barisan/Barisan Konvergen (Metrik)|Barisan Konvergen (Metrik)]]
+ * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
+ * [[Semester 3/Fungsi Real/Ruang Lengkap/Ruang Metrik Lengkap]]
+ * [[Semester 3/Fungsi Real/Ruang Metrik/Himpunan Padat]]
+ * [[Semester 3/Fungsi Real/Barisan/Barisan Cauchy (Metrik)]]
+ * [[Semester 3/Fungsi Real/Barisan/Barisan Konvergen (Metrik)|Barisan Konvergen (Metrik)]]

@@ -14,4 +14,4 @@ Terbukti $fg$ juga fungsi multiplikatif
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 4/Pengantar Teori Bilangan/Fungsi Aritmatika/Fungsi Multiplikatif]]
+ * [[Semester 4/Pengantar Teori Bilangan/Fungsi Aritmatika/Fungsi Multiplikatif]]

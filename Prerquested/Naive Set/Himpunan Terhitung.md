@@ -4,6 +4,6 @@ Misalkan $S$ suatu himpunan. $S$ dikatakan **himpunan terhitung** jika $S$ berhi
 
 ***
 ## Definition Used
-* [[Buat Backup/Prerquested/Naive Set/Himpunan]]
-* [[Buat Backup/Prerquested/Naive Set/Himpunan Berhingga]]
-* [[Buat Backup/Prerquested/Naive Set/Himpunan Ternomorkan (Denumerable)]]
+* [[Prerquested/Naive Set/Himpunan]]
+* [[Prerquested/Naive Set/Himpunan Berhingga]]
+* [[Prerquested/Naive Set/Himpunan Ternomorkan (Denumerable)]]

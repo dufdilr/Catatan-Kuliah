@@ -5,4 +5,4 @@ $$A \times B := \{ (a, b) : a\in A, b \in B \}$$
 
 ***
 ## Definition Used:
-* [[Buat Backup/Prerquested/Naive Set/Himpunan|Himpunan]]
+* [[Prerquested/Naive Set/Himpunan|Himpunan]]

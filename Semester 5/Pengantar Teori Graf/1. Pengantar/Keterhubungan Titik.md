@@ -4,5 +4,5 @@ Misalkan $G(V, E, \phi)$ suatu graf. Titik $u, v \in V$ dikatakan **terhubung** 
 
 ***
 ## Definition Used
-* [[Buat Backup/Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
-* [[Buat Backup/Semester 5/Pengantar Teori Graf/1. Pengantar/Path (Graf)|Path]]
+* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
+* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Path (Graf)|Path]]

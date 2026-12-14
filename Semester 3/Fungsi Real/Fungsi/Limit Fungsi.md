@@ -10,6 +10,6 @@ $$
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Buat Backup/Semester 3/Fungsi Real/Topologi/Titik Limit|Titik Limit]]
- * [[Buat Backup/Prerquested/Relasi dan Fungsi/Fungsi]]
+ * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
+ * [[Semester 3/Fungsi Real/Topologi/Titik Limit|Titik Limit]]
+ * [[Prerquested/Relasi dan Fungsi/Fungsi]]

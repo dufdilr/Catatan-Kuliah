@@ -41,4 +41,4 @@ $$
 $$
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]
+ * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]

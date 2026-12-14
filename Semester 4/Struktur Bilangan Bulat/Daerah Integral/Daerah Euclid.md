@@ -10,5 +10,5 @@ Suatu daerah integral $D$ disebut **daerah euclid** jika terdapat pemetaan $\del
 ***
 
 ## Definition Used 
- * [[Buat Backup/Semester 4/Struktur Bilangan Bulat/Daerah Integral/Daerah Integral]]
- * [[Buat Backup/Prerquested/Relasi dan Fungsi/Fungsi]]
+ * [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Daerah Integral]]
+ * [[Prerquested/Relasi dan Fungsi/Fungsi]]

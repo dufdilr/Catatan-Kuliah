@@ -4,4 +4,4 @@ Misalkan $G$ adalah suatu graf. Maka, didefinisikan **barisan derajat** dari $G$
 
 ***
 ## Definition Used
-* [[Buat Backup/Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
+* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]

@@ -184,6 +184,6 @@ Sehingga $\mathbf{I}_m \mathbf{A} = \mathbf{A}$.
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]
- * [[Buat Backup/Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Operasi Matriks]]
- * [[Buat Backup/Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
+ * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]
+ * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Operasi Matriks]]
+ * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]

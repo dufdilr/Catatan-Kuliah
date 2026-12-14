@@ -27,4 +27,4 @@ $$
 
 ***
 ## Definition Used:
-* [[Buat Backup/Semester 3/Fungsi Real/Ruang Metrik/Ruang Hasil Kali Dalam]]
+* [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Hasil Kali Dalam]]

@@ -13,5 +13,5 @@ kontradiksi dengan hipotesa. Terbukti $x = 0$.
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 5/Pengantar Analisis Real/Bilangan Real/Aksioma Bilangan Real]]
- * [[Buat Backup/Semester 5/Pengantar Analisis Real/Bilangan Real/Urutan Bilangan Real]]
+ * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Aksioma Bilangan Real]]
+ * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Urutan Bilangan Real]]

@@ -8,4 +8,4 @@ dengan $q(c) \neq 0$.
 
 ***
 ## Definition Used 
- * [[Buat Backup/Semester 5/Struktur Aljabar/Polinomial/Gelanggang Polinomial]]
+ * [[Semester 5/Struktur Aljabar/Polinomial/Gelanggang Polinomial]]
