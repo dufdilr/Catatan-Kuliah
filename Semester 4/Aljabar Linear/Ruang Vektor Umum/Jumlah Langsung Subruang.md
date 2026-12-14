@@ -8,6 +8,6 @@ $$
 
 ***
 ## Definition Used:
-* [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
-* [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Subruang Vektor]]
-* [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Jumlah Subruang]]
+* [[Ruang Vektor]]
+* [[Subruang Vektor]]
+* [[Jumlah Subruang]]

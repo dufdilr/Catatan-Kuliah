@@ -9,12 +9,12 @@ dengan $u$ adalah unit di $\mathbb{F}[x]$ dan $p_1, p_{2}, \cdots,p_k$ unsur tak
 ---
 ## Bukti
 
-Berdasarkan [[Semester 5/Struktur Aljabar/Polinomial/Polinomial Lapangan Sebagai Daerah Euclid|teorema]] maka $\mathbb{F}[x]$ adalah [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Daerah Ideal Utama]]. Berdasarkan [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Faktorisasi Tunggal di Daerah Ideal Utama]] maka terbukti.
+Berdasarkan [[Polinomial Lapangan Sebagai Daerah Euclid|teorema]] maka $\mathbb{F}[x]$ adalah [[Daerah Ideal Utama]]. Berdasarkan [[Faktorisasi Tunggal di Daerah Ideal Utama]] maka terbukti.
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Lapangan/Lapangan]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Unsur Unit (Ring)]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Unsur Tak Tereduksi (Ring)]]
- * [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Daerah Ideal Utama]]
- * [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Daerah Faktorisasi Tunggal]]
+ * [[Lapangan]]
+ * [[Unsur Unit (Ring)]]
+ * [[Unsur Tak Tereduksi (Ring)]]
+ * [[Daerah Ideal Utama]]
+ * [[Daerah Faktorisasi Tunggal]]

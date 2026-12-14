@@ -25,10 +25,10 @@ $$
 & \Rightarrow rx \in J
 \end{align*}
 $$
-Jelas bahwa $I \subseteq J$ karena $0+I \in \mathcal{A}$. Berdasarkan [[Semester 5/Struktur Aljabar/Gelanggang/Karakterisasi Ideal]] maka $J$ ideal dari $R$. Terbukti.
+Jelas bahwa $I \subseteq J$ karena $0+I \in \mathcal{A}$. Berdasarkan [[Karakterisasi Ideal]] maka $J$ ideal dari $R$. Terbukti.
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Ideal (Ring)]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Hasil Bagi]]
+ * [[Gelanggang]]
+ * [[Ideal (Ring)]]
+ * [[Gelanggang Hasil Bagi]]

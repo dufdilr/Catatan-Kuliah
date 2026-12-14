@@ -6,5 +6,5 @@ Misalkan $A$ suatu himpunan dan $f: A \to A$. Titik $a\in A$ disebut **titik tet
 ---
 
 ## Definition Used 
- * [[Prerquested/Naive Set/Himpunan]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi]]
+ * [[Himpunan]]
+ * [[Fungsi]]

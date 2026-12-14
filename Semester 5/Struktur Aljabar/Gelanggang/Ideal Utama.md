@@ -8,10 +8,10 @@ $\langle r \rangle$ adalah ideal dari $R$. Lebih lanjut $I = \langle r \rangle$ 
 
 ## Bukti
 
-Jelas karena $I$ adalah [[Semester 5/Struktur Aljabar/Gelanggang/Ideal Terbangun]] yang dibangun oleh himpunan $\{ r \}$.
+Jelas karena $I$ adalah [[Ideal Terbangun]] yang dibangun oleh himpunan $\{ r \}$.
 ***
 
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Ideal (Ring)]]
- * [[Semester 5/Struktur Aljabar/Grup/Subhimpunan Terbangun]]
+ * [[Gelanggang Komutatif]]
+ * [[Ideal (Ring)]]
+ * [[Subhimpunan Terbangun]]

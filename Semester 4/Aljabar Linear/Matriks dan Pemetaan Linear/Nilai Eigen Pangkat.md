@@ -18,7 +18,7 @@ Berarti $v \in \text{Eig}_{\lambda^k}(T^k)$. Lebih lanjut, karena terdapat $v \n
 
 ***
 ## Definition Used 
- * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Pemetaan Linear]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Vektor dan Nilai Eigen]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Ruang Eigen]]
+ * [[Ruang Vektor]]
+ * [[Pemetaan Linear]]
+ * [[Vektor dan Nilai Eigen]]
+ * [[Ruang Eigen]]

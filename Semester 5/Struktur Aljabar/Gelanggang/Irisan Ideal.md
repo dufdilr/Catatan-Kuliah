@@ -9,16 +9,16 @@ juga merupakan ideal bagi $A$.
 ---
 ## Bukti
 
-Berdasarkan [[Semester 5/Struktur Aljabar/Gelanggang/Irisan Subgelanggang]] maka $I$ juga membentuk subgelanggang dari $A$. 
+Berdasarkan [[Irisan Subgelanggang]] maka $I$ juga membentuk subgelanggang dari $A$. 
 
 Perhatikan bahwa $a \in I_{1}$ dan $a \in I_{2}$. Artinya $ar, ra \in I_{1}$ dan $ar, ra \in I_{2}$. Akibatnya 
 $$
 ar, ra \in I_{1}\cap I_{2} = I
 $$
-Berdasarkan [[Semester 5/Struktur Aljabar/Gelanggang/Karakterisasi Ideal]] maka $I$ juga ideal dari $A$.
+Berdasarkan [[Karakterisasi Ideal]] maka $I$ juga ideal dari $A$.
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Ideal (Ring)]]
- * [[Prerquested/Naive Set/Irisan Gabungan dan Komplemen Himpunan]]
+ * [[Gelanggang]]
+ * [[Ideal (Ring)]]
+ * [[Irisan Gabungan dan Komplemen Himpunan]]

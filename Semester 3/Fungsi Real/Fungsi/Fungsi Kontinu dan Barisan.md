@@ -7,12 +7,12 @@ $$\forall \{x_n\} \subseteq A:\ x_n \to c \ \Rightarrow \ f\{x_n\} \to f(c)$$
 
 ## Bukti
 
-Jelas dengan substitusi $l = f(c)$ pada [[Semester 3/Fungsi Real/Fungsi/Limit Fungsi|teorema sebelumnya]].
+Jelas dengan substitusi $l = f(c)$ pada [[Limit Fungsi|teorema sebelumnya]].
 
 ***
 
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi]]
- * [[Semester 3/Fungsi Real/Fungsi/Fungsi Kontinu]]
- * [[Semester 3/Fungsi Real/Barisan/Barisan Konvergen (Metrik)|Barisan Konvergen (Metrik)]]
+ * [[Ruang Metrik]]
+ * [[Fungsi]]
+ * [[Fungsi Kontinu]]
+ * [[Barisan Konvergen (Metrik)]]

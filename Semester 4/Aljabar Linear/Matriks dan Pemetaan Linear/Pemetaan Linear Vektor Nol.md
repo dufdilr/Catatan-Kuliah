@@ -16,5 +16,5 @@ $$
 
 ***
 ## Definition Used 
- * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Pemetaan Linear]]
+ * [[Ruang Vektor]]
+ * [[Pemetaan Linear]]

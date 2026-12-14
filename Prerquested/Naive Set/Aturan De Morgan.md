@@ -43,6 +43,6 @@ $$
 
 ***
 ## Definition Used
-* [[Prerquested/Naive Set/Himpunan]]
-* [[Prerquested/Naive Set/Irisan Gabungan dan Komplemen Himpunan]]
+* [[Himpunan]]
+* [[Irisan Gabungan dan Komplemen Himpunan]]
 

@@ -4,10 +4,10 @@ Misalkan $U, V$ ruang vektor atas lapangan $\mathbb{F}$. Himpunan $\mathcal{L}(U
 
 ---
 ## Bukti
-Jelas berdasarkan [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Sifat Operasi Pemetaan Linear]] memenuhi [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor|Aksioma Ruang Vektor]].
+Jelas berdasarkan [[Sifat Operasi Pemetaan Linear]] memenuhi [[Ruang Vektor|Aksioma Ruang Vektor]].
 
 ***
 ## Definition Used 
- * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Pemetaan Linear]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Operasi pada Pemetaan Linear]]
+ * [[Ruang Vektor]]
+ * [[Pemetaan Linear]]
+ * [[Operasi pada Pemetaan Linear]]

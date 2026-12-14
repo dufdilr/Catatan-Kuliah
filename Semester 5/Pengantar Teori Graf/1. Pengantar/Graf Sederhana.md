@@ -1,6 +1,6 @@
 #Definisi
 
-Suatu **[[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf|graf]]** $G(V, E, \phi)$ disebut **graf sederhana** jika dan hanya jika graf tersebut tidak memuat *loop* maupun *multiple edges*.
+Suatu **[[Graf|graf]]** $G(V, E, \phi)$ disebut **graf sederhana** jika dan hanya jika graf tersebut tidak memuat *loop* maupun *multiple edges*.
 
 Lebih lanjut, jika $G$ graf sederhana maka dapat dituliskan sebagai $G(V, E)$ dengan
 * $V$ himpunan tak-kosong yang merupakan himpunan **titik**
@@ -8,6 +8,6 @@ Lebih lanjut, jika $G$ graf sederhana maka dapat dituliskan sebagai $G(V, E)$ de
 
 ***
 ## Definition Used:
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf|Graf]]
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Loop dan Multiple Edges]]
+* [[Graf]]
+* [[Loop dan Multiple Edges]]
 

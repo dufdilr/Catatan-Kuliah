@@ -31,4 +31,4 @@ Terbukti $R$ adalah gelanggang komutatif.
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
+ * [[Gelanggang Komutatif]]

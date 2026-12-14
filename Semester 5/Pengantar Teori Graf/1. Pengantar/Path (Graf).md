@@ -6,5 +6,5 @@ Path dengan titik awal $u$ dan titik akhir $v$ disebut $(u, v)-$path. Jika graf 
 
 ***
 ## Definition Used
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Walk (Graf)|Walk]]
+* [[Graf]]
+* [[Walk (Graf)|Walk]]

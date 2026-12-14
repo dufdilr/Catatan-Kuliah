@@ -4,5 +4,5 @@ Misalkan $(X, d)$ suatu ruang metrik. Subhimpunan $Y \subseteq X$ disebut **subr
 
 ***
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Semester 3/Fungsi Real/Ruang Lengkap/Ruang Metrik Lengkap]]
+ * [[Ruang Metrik]]
+ * [[Ruang Metrik Lengkap]]

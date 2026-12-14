@@ -3,7 +3,7 @@
 Misalkan $G$ suatu graf dengan $V(G) = v_{1}, v_{2}, \cdots , v_{n}$ dan matriks ketetanggaan **$A$**. Banyak $(v_i, v_j)-$walk dengan panjang $k$ adalah entri $(i, j)$ pada matriks $A^k$.
 
 ## Bukti
-Akan dibuktikan dengan [[Prerquested/Prinsip Induksi Matematika|induksi]]
+Akan dibuktikan dengan [[Prinsip Induksi Matematika|induksi]]
 ### Kasus Basis
 Jelas untuk $k = 0$ banyak $k$-walk hanyalah dari titik ke titik tersebut. Artinya $A^0 = I$.
 
@@ -16,6 +16,6 @@ yang tidak lain banyak jalan dengan panjang $k+1$ dari $v_i$ ke $v_j$.
 
 ***
 ## Definition Used
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Matriks Ketetanggaan]]
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Walk (Graf)]]
+* [[Graf]]
+* [[Matriks Ketetanggaan]]
+* [[Walk (Graf)]]

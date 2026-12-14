@@ -34,14 +34,14 @@ aC \in \mathrm{Inti}(\phi) &\ \iff \phi(aC) = B \\
 $$
 Maka $\mathrm{Inti}(\phi) = B/C$.
 
-Berdasarkan [[Semester 5/Struktur Aljabar/Grup/Homomorfisma Grup/Teorema Isomorfisma Pertama (Grup)]] maka
+Berdasarkan [[Teorema Isomorfisma Pertama (Grup)]] maka
 $$
 (A/C)/(B/C) \cong A/B
 $$
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Subgrup Normal/Subgrup Normal]]
- * [[Semester 5/Struktur Aljabar/Grup/Subgrup Normal/Grup Hasil Bagi]]
- * [[Semester 5/Struktur Aljabar/Grup/Homomorfisma Grup/Isomorfisma (Grup)]]
+ * [[Grup]]
+ * [[Subgrup Normal]]
+ * [[Grup Hasil Bagi]]
+ * [[Isomorfisma (Grup)]]

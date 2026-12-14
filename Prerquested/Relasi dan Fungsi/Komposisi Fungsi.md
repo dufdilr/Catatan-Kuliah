@@ -8,5 +8,5 @@ untuk setiap $a \in A$.
 
 ***
 ## Definition Used 
- * [[Prerquested/Naive Set/Himpunan]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi]]
+ * [[Himpunan]]
+ * [[Fungsi]]

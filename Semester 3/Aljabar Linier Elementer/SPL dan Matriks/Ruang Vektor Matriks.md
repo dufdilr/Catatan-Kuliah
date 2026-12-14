@@ -5,10 +5,10 @@ Misalkan suatu lapangan $\mathbb{F}$. Himpunan $M_{m \times n}(\mathbb{F})$ deng
 ---
 
 ## Bukti
-Jelas berdasarkan [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Sifat Operasi Matriks]] memenuhi semua [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor|Aksioma Ruang Vektor]].
+Jelas berdasarkan [[Sifat Operasi Matriks]] memenuhi semua [[Ruang Vektor|Aksioma Ruang Vektor]].
 
 ***
 ## Definition Used 
- * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Operasi Matriks]]
+ * [[Ruang Vektor]]
+ * [[Matriks]]
+ * [[Operasi Matriks]]

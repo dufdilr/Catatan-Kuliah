@@ -3,5 +3,5 @@ Misalkan $X$ suatu himpunan tak-kosong dan $*$ adalah operasi pada $X$. Tupel $(
 
 ***
 ## Definition Used:
-* [[Prerquested/Naive Set/Himpunan]]
-* [[Prerquested/Relasi dan Fungsi/Operasi]]
+* [[Himpunan]]
+* [[Operasi]]

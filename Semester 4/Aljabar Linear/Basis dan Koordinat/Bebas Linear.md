@@ -3,5 +3,5 @@ Misalkan $V$ ruang vektor atas lapangan $\mathbb{F}$. Suatu subhimpunan $W \subs
 
 ***
 ## Definition Used 
- * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
- * [[Semester 4/Aljabar Linear/Basis dan Koordinat/Bergantung Linear]]
+ * [[Ruang Vektor]]
+ * [[Bergantung Linear]]

@@ -9,9 +9,9 @@ Misalkan $(X, d)$ ruang metrik
 
 ## Bukti
 
-Jelas berdasarkan [[Semester 3/Fungsi Real/Topologi/Topologi Himpunan Buka|Teorema]] Sebelumnya dan [[Prerquested/Naive Set/Aturan De Morgan]]
+Jelas berdasarkan [[Topologi Himpunan Buka|Teorema]] Sebelumnya dan [[Aturan De Morgan]]
 
 ***
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Semester 3/Fungsi Real/Topologi/Himpunan Tutup]]
+ * [[Ruang Metrik]]
+ * [[Himpunan Tutup]]

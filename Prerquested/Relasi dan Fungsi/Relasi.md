@@ -6,5 +6,5 @@ Lebih lanjut, jika $A = B$ maka biasa kita sebut sebagai *relasi pada himpunan $
 
 ***
 ## Definition Used:
-* [[Prerquested/Naive Set/Himpunan]]
-* [[Prerquested/Relasi dan Fungsi/Perkalian Kartesian]]
+* [[Himpunan]]
+* [[Perkalian Kartesian]]

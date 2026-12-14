@@ -6,4 +6,4 @@ $$\forall b \in B, \ \exists\ a \in A: f(a) = b$$
 
 ***
 ## Definition Used:
-* [[Prerquested/Relasi dan Fungsi/Fungsi]]
+* [[Fungsi]]

@@ -25,10 +25,10 @@ $$
 & \Rightarrow gk_{1}g^{-1} \in K
 \end{align*}
 $$
-Berdasarkan [[Semester 5/Struktur Aljabar/Grup/Subgrup Normal/Karakterisasi Subgrup Normal]] maka $K \unlhd G$. Terbukti.
+Berdasarkan [[Karakterisasi Subgrup Normal]] maka $K \unlhd G$. Terbukti.
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Subgrup Normal/Subgrup Normal]]
- * [[Semester 5/Struktur Aljabar/Grup/Subgrup Normal/Grup Hasil Bagi]]
+ * [[Grup]]
+ * [[Subgrup Normal]]
+ * [[Grup Hasil Bagi]]

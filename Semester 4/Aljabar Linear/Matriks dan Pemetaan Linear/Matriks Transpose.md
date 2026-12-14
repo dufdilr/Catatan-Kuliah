@@ -5,4 +5,4 @@ $$
 \mathbf{A}^T_{i,j} = a_{j, i}
 $$***
 ## Definition Used 
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]
+ * [[Matriks]]

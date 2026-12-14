@@ -27,4 +27,4 @@ $$
 
 ***
 ## Definition Used:
-* [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Hasil Kali Dalam]]
+* [[Ruang Hasil Kali Dalam]]

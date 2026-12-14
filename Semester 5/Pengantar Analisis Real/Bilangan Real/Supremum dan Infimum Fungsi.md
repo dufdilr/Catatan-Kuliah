@@ -31,6 +31,6 @@ $$
 
 ***
 ## Definition Used 
- * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Fungsi Terbatas]]
- * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Supremum]]
- * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Infimum]]
+ * [[Fungsi Terbatas]]
+ * [[Supremum]]
+ * [[Infimum]]

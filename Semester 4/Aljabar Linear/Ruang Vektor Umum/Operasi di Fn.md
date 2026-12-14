@@ -10,5 +10,5 @@ $$
 $$
 ***
 ## Definition Used
-* [[Semester 5/Struktur Aljabar/Lapangan/Lapangan]]
-* [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Himpunan Fn]]
+* [[Lapangan]]
+* [[Himpunan Fn]]

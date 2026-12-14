@@ -4,5 +4,5 @@ Fungsi yang terdefinisi di bilangan Asli $f: \mathbb{N} \to \mathbb{R}$ disebut 
 
 ***
 ## Definition Used 
- * [[Prerquested/Relasi dan Fungsi/Fungsi]]
- * [[Prerquested/Bilangan Asli]]
+ * [[Fungsi]]
+ * [[Bilangan Asli]]

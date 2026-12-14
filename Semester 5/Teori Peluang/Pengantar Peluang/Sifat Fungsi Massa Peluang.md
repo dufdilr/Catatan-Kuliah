@@ -20,5 +20,5 @@ $$
 ***
 
 ## Definition Used
-* [[Semester 5/Teori Peluang/Pengantar Peluang/Fungsi Peluang]]
+* [[Fungsi Peluang]]
 

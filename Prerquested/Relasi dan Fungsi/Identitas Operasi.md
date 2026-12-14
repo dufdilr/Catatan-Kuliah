@@ -14,4 +14,4 @@ $$
 
 ***
 ## Definition Used 
- * [[Prerquested/Relasi dan Fungsi/Operasi]]
+ * [[Operasi]]

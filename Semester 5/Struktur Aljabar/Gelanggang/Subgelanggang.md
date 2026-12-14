@@ -4,4 +4,4 @@ Misalkan $(R, +, \cdot)$ adalah suatu gelanggang. Himpunan tak-kosong $K \subset
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
+ * [[Gelanggang]]

@@ -22,9 +22,9 @@ k\cdot \text{ord}(S) &= \text{ord}(G) \\
 $$
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Orde Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Subgrup]]
- * [[Semester 5/Struktur Aljabar/Grup/Teorema Lagrange/Koset Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Teorema Lagrange/Indeks Subgrup]]
- * [[Semester 5/Struktur Aljabar/Grup/Teorema Lagrange/Himpunan Hasil Bagi]]
+ * [[Grup]]
+ * [[Orde Grup]]
+ * [[Subgrup]]
+ * [[Koset Grup]]
+ * [[Indeks Subgrup]]
+ * [[Himpunan Hasil Bagi]]

@@ -5,4 +5,4 @@ v = cw \quad \text{ atau } \quad w = cv
 $$
 ***
 ## Definition Used 
- * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
+ * [[Ruang Vektor]]

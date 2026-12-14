@@ -28,6 +28,6 @@ Karena $\sim_S$ bersifat refleksif, simetris dan transitif maka $\sim_S$ merupak
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Subgrup]]
- * [[Prerquested/Relasi dan Fungsi/Relasi Ekuivalen]]
+ * [[Grup]]
+ * [[Subgrup]]
+ * [[Relasi Ekuivalen]]

@@ -22,6 +22,6 @@ Terbukti.
 
 ***
 ## Definition Used 
- * [[Semester 4/Pengantar Teori Bilangan/Akar Primitif/Akar Primitif]]
- * [[Semester 4/Struktur Bilangan Bulat/Struktur Modulo Bilangan/Fungsi Euler-Phi]]
- * [[Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Faktor Persekutuan Terbesar]]
+ * [[Akar Primitif]]
+ * [[Fungsi Euler-Phi]]
+ * [[Faktor Persekutuan Terbesar]]

@@ -4,6 +4,6 @@ Misalkan $(X, d)$ suatu ruang metrik. $X$ disebut **ruang metrik lengkap** (*Com
 
 ***
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Semester 3/Fungsi Real/Barisan/Barisan Cauchy (Metrik)]]
- * [[Semester 3/Fungsi Real/Barisan/Barisan Konvergen (Metrik)|Barisan Konvergen (Metrik)]]
+ * [[Ruang Metrik]]
+ * [[Barisan Cauchy (Metrik)]]
+ * [[Barisan Konvergen (Metrik)]]

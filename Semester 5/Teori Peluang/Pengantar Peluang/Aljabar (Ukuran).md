@@ -10,4 +10,4 @@ $$
 
 ***
 ## Definition Used:
-* [[Prerquested/Naive Set/Himpunan]]
+* [[Himpunan]]

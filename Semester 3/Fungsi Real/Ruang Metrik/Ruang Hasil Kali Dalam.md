@@ -11,4 +11,4 @@ Lebih lanjut, pasangan $(\mathbb{V}, \langle\cdot,\cdot\rangle)$ disebut sebagai
 
 ***
 ## Definition Used:
-* [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
+* [[Ruang Vektor]]

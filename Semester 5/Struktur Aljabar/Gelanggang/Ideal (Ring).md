@@ -17,5 +17,5 @@ Lebih lanjut, $I$ disebut **ideal** apabila $I$ adalah *ideal kiri* dan *ideal k
 ***
 
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
- * [[Prerquested/Naive Set/Himpunan]]
+ * [[Gelanggang]]
+ * [[Himpunan]]

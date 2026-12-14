@@ -11,6 +11,6 @@ Namun jelas $A = f^{-1}(B)$. Kontradiksi dengan hipotesis awal $|A| > |B|$.
 
 ***
 ## Definition Used 
- * [[Prerquested/Naive Set/Himpunan]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi Injektif]]
- * [[Prerquested/Naive Set/Kardinalitas Himpunan]]
+ * [[Himpunan]]
+ * [[Fungsi Injektif]]
+ * [[Kardinalitas Himpunan]]

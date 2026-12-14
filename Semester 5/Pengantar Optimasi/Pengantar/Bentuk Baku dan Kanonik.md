@@ -7,4 +7,4 @@ Suatu permasalahan minimum dengan kendala berupa $A \textbf{x} \ge \textbf{b}$ d
 ***
 
 ## Definition Used
-* [[Semester 5/Pengantar Optimasi/Pengantar/Program Linear]]
+* [[Program Linear]]

@@ -47,5 +47,5 @@ Karena keempat aksioma terpenuhi, maka $(\mathbb{V}, d_{\|\cdot\|})$ adalah ruan
 
 ***
 ## Definition Used:
-* [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
-* [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Bernorm]]
+* [[Ruang Metrik]]
+* [[Ruang Bernorm]]

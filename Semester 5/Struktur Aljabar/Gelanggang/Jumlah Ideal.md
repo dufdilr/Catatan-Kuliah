@@ -22,9 +22,9 @@ Perhatikan bahwa $I_{1}$ dan $I_{2}$ ideal. Karena $x_{1}, y_{1} \in I_{1}$ dan 
 $$
 x-y, xr, rx \in I_{1}+I_{2}
 $$
-Berdasarkan [[Semester 5/Struktur Aljabar/Gelanggang/Karakterisasi Ideal]] maka $I_{1}+I_{2}$ membentuk ideal dari $A$.
+Berdasarkan [[Karakterisasi Ideal]] maka $I_{1}+I_{2}$ membentuk ideal dari $A$.
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Ideal (Ring)]]
+ * [[Gelanggang]]
+ * [[Ideal (Ring)]]

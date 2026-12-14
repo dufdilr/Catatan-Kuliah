@@ -4,5 +4,5 @@ Suatu graf $G(V, E, \phi)$ dikatakan **asiklik** jika tidak mengandung siklik. G
 
 ***
 ## Definition Used
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Siklus (Graf)]]
+* [[Graf]]
+* [[Siklus (Graf)]]

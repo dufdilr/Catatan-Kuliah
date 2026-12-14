@@ -11,5 +11,5 @@ Dengan kata lain, supremum adalah *batas atas terkecil*.
 
 ***
 ## Definition Used 
- * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Aksioma Bilangan Real]]
- * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Himpunan Terbatas di Atas]]
+ * [[Aksioma Bilangan Real]]
+ * [[Himpunan Terbatas di Atas]]

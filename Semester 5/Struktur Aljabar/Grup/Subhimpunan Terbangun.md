@@ -14,5 +14,5 @@ $$
 $A$ disebut himpunan pembangun dari  $\langle A \rangle$.
 ***
 ## Definition Used
-* [[Semester 5/Struktur Aljabar/Grup/Grup]]
-* [[Prerquested/Naive Set/Himpunan]]
+* [[Grup]]
+* [[Himpunan]]

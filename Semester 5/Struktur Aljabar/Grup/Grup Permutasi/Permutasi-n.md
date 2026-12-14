@@ -4,4 +4,4 @@ Untuk setiap bilangan asli $n$, misalkan $\mathbb{N}_{n} := \{ 1, 2, \cdots n \}
 
 ***
 ## Definition Used 
- * [[Prerquested/Relasi dan Fungsi/Fungsi Bijektif]]
+ * [[Fungsi Bijektif]]

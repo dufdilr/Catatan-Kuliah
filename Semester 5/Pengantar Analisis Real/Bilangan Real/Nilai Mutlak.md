@@ -10,5 +10,5 @@ $$
 
 ***
 ## Definition Used 
- * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Aksioma Bilangan Real]]
- * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Urutan Bilangan Real]]
+ * [[Aksioma Bilangan Real]]
+ * [[Urutan Bilangan Real]]

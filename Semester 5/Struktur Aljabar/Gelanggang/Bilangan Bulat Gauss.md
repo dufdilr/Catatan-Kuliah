@@ -15,4 +15,4 @@ $$
 
 ***
 ## Definition Used 
- * [[Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Aksioma Bilangan Bulat]]
+ * [[Aksioma Bilangan Bulat]]

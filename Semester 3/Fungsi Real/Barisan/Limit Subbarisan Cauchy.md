@@ -16,6 +16,6 @@ Artinya $\forall \ n>N: \ d(x_n, x) < \varepsilon$. Terbukti bahwa $(x_{n})$ bar
 
 ***
 ## Definition Used:
-* [[Semester 3/Fungsi Real/Barisan/Barisan Konvergen (Metrik)|Barisan Konvergen (Metrik)]]
-* [[Semester 3/Fungsi Real/Barisan/Barisan Cauchy (Metrik)]]
-* [[Semester 3/Fungsi Real/Barisan/Subbarisan]]
+* [[Barisan Konvergen (Metrik)]]
+* [[Barisan Cauchy (Metrik)]]
+* [[Subbarisan]]

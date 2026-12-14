@@ -16,4 +16,4 @@ $$
 
 ***
 ## Definition Used
-* [[Semester 5/Pengantar Analisis Real/Bilangan Real/Aksioma Bilangan Real|Aksioma Bilangan Real]]
+* [[Aksioma Bilangan Real]]

@@ -9,5 +9,5 @@ Dengan kata lain, himpunan $X$ dikatakan himpunan konveks jika setiap kombinasi 
 ***
 
 ## Definition Used
-* [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
-* [[Semester 5/Pengantar Optimasi/Pengantar/Kombinasi Konveks]]
+* [[Ruang Vektor]]
+* [[Kombinasi Konveks]]

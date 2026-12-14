@@ -5,4 +5,4 @@ $$f(a) = f(b) \quad \Rightarrow \quad a = b$$
 
 ***
 ## Definition Used:
-* [[Prerquested/Relasi dan Fungsi/Fungsi]]
+* [[Fungsi]]

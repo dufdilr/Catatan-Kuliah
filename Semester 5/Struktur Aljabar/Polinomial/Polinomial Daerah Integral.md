@@ -18,5 +18,5 @@ Terbukti $R[x]$ juga merupakan daerah integral.
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Polinomial/Gelanggang Polinomial]]
- * [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Daerah Integral]]
+ * [[Gelanggang Polinomial]]
+ * [[Daerah Integral]]

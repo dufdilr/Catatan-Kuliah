@@ -8,5 +8,5 @@ $$
 ---
 
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi]]
+ * [[Grup]]
+ * [[Fungsi]]

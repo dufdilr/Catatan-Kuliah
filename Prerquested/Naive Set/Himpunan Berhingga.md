@@ -8,6 +8,6 @@ untuk suatu bilangan cacah $n$.
 
 ***
 ## Definition Used
-* [[Prerquested/Naive Set/Himpunan]]
-* [[Prerquested/Naive Set/Kardinalitas Himpunan]]
-* [[Prerquested/Bilangan Cacah]]
+* [[Himpunan]]
+* [[Kardinalitas Himpunan]]
+* [[Bilangan Cacah]]

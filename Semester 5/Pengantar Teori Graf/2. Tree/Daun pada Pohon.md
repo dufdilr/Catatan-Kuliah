@@ -38,8 +38,8 @@ Karena $P$ path jelas $u \neq v$. Terbukti $G$ memiliki setidaknya dua buah daun
 
 ## Definition Used
 
-* [[Semester 5/Pengantar Teori Graf/2. Tree/Pohon (Graf)]]
+* [[Pohon (Graf)]]
 
-* [[Semester 5/Pengantar Teori Graf/2. Tree/Daun (Graf)]]
+* [[Daun (Graf)]]
 
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Path (Graf)]]
+* [[Path (Graf)]]

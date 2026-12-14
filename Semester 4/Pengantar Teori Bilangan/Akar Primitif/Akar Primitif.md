@@ -9,6 +9,6 @@ Lebih lanjut, jika terdapat bilangan asli $r$ yang memenuhi maka $n$ disebut **m
 ***
 
 ## Definition Used 
- * [[Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Relatif Prima]]
- * [[Semester 4/Pengantar Teori Bilangan/Akar Primitif/Orde Modulo]]
- * [[Semester 4/Struktur Bilangan Bulat/Struktur Modulo Bilangan/Fungsi Euler-Phi]]
+ * [[Relatif Prima]]
+ * [[Orde Modulo]]
+ * [[Fungsi Euler-Phi]]

@@ -5,5 +5,5 @@ $$
 $$
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Homomorfisma Grup/Isomorfisma (Grup)]]
+ * [[Grup]]
+ * [[Isomorfisma (Grup)]]

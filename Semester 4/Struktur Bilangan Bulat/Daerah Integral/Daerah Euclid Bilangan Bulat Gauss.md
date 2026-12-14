@@ -75,5 +75,5 @@ Terbukti $\mathbb{Z}[i]$ membentuk daerah euclid.
 ***
 
 ## Definition Used 
- * [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Daerah Euclid]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Bilangan Bulat Gauss]]
+ * [[Daerah Euclid]]
+ * [[Gelanggang Bilangan Bulat Gauss]]

@@ -12,6 +12,6 @@ Maka $Z(G) \unlhd G$.
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Pusat Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Subgrup Normal/Subgrup Normal]]
+ * [[Grup]]
+ * [[Pusat Grup]]
+ * [[Subgrup Normal]]

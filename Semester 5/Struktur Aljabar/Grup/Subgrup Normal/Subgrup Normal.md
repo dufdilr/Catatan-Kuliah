@@ -7,5 +7,5 @@ dan dinotasikan sebagai $N \unlhd G$ .
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Subgrup]]
+ * [[Grup]]
+ * [[Subgrup]]

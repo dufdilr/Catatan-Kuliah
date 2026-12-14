@@ -7,5 +7,5 @@ $$d_Y(f(x_1),f(x_2) ) \le \alpha \cdot d_X(x_1, x_2)$$
 ***
 
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi]]
+ * [[Ruang Metrik]]
+ * [[Fungsi]]

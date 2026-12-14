@@ -6,5 +6,5 @@ Misalkan $D$ suatu daerah integral dan $a, b \in D$ unsur tak-nol. Elemen $d$ di
 
 ***
 ## Definition Used 
- * [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Daerah Integral]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Keterbagian (Ring)]]
+ * [[Daerah Integral]]
+ * [[Keterbagian (Ring)]]

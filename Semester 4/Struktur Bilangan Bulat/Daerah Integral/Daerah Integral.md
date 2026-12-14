@@ -5,6 +5,6 @@ Suatu gelanggang Komutatif dengan Unsur Kesatuan $(R, +, \cdot)$. Gelanggang $R$
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Unit]]
- * [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Unsur Pembagi Nol (Ring)]]
+ * [[Gelanggang Komutatif]]
+ * [[Gelanggang Unit]]
+ * [[Unsur Pembagi Nol (Ring)]]

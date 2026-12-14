@@ -27,6 +27,6 @@ Terbukti $aS = bS$
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Teorema Lagrange/Koset Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Teorema Lagrange/Relasi Subgrup]]
+ * [[Koset Grup]]
+ * [[Grup]]
+ * [[Relasi Subgrup]]

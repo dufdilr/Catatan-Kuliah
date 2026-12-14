@@ -9,4 +9,4 @@ Lebih lanjut, pasangan $(\mathbb{V}, \|\cdot\|)$ disebut sebagai **Ruang Bernorm
 
 ***
 ## Definition Used:
-* [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
+* [[Ruang Vektor]]

@@ -51,7 +51,7 @@ $$\lim_{n\to\infty} d(x_n, y_n) = 0$$
     &= \varepsilon
     \end{align*}
     $$
-    Karena untuk setiap $\varepsilon > 0$ berlaku $d(x, y)<\varepsilon$ [[Semester 5/Pengantar Analisis Real/Bilangan Real/Teorema Karakterisasi Nol|maka]] $d(x, y) = 0$.
+    Karena untuk setiap $\varepsilon > 0$ berlaku $d(x, y)<\varepsilon$ [[Teorema Karakterisasi Nol|maka]] $d(x, y) = 0$.
 
     Terbukti bahwa $x = y$. ■
 

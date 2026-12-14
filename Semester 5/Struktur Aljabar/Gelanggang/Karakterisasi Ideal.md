@@ -7,11 +7,11 @@ Misalkan suatu gelanggang $(R, +, \cdot)$. $I$ subhimpunan takkosong dari $R$ ad
 ---
 ## Bukti
 ### $(\Rightarrow)$
-Jelas karena sifat [[Semester 5/Struktur Aljabar/Gelanggang/Ideal (Ring)]]
+Jelas karena sifat [[Ideal (Ring)]]
 ### $(\Leftarrow)$
-Berdasarkan [[Semester 5/Struktur Aljabar/Grup/Karakterisasi Subgrup]] maka $(I, +)$ membentuk grup. Sifat komutatif diwariskan dari gelanggang. Lebih lanjut, sifat $2$ memenuhi syarat terakhir dari ideal. Terbukti $I$ membentuk ideal dari $R$
+Berdasarkan [[Karakterisasi Subgrup]] maka $(I, +)$ membentuk grup. Sifat komutatif diwariskan dari gelanggang. Lebih lanjut, sifat $2$ memenuhi syarat terakhir dari ideal. Terbukti $I$ membentuk ideal dari $R$
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Ideal (Ring)]]
+ * [[Gelanggang]]
+ * [[Ideal (Ring)]]

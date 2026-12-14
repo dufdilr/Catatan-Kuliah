@@ -28,7 +28,7 @@ Terbukti bahwa $\displaystyle \lim_{x \to c} f(x) = l$
 
 ***
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi]]
- * [[Semester 3/Fungsi Real/Fungsi/Limit Fungsi]]
- * [[Semester 3/Fungsi Real/Barisan/Barisan Konvergen (Metrik)|Barisan Konvergen (Metrik)]]
+ * [[Ruang Metrik]]
+ * [[Fungsi]]
+ * [[Limit Fungsi]]
+ * [[Barisan Konvergen (Metrik)]]

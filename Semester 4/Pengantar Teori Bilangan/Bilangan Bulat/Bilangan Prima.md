@@ -5,6 +5,6 @@ Suatu bilangan asli $p > 1$ disebut **prima** jika $\forall a \in \mathbb{Z}$ be
 
 ***
 ## Definition Used:
-* [[Prerquested/Bilangan Asli]]
-* [[Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Keterbagian]]
-* [[Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Relatif Prima]]
+* [[Bilangan Asli]]
+* [[Keterbagian]]
+* [[Relatif Prima]]

@@ -25,4 +25,4 @@ $$
 
 ***
 ## Definition Used 
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]
+ * [[Matriks]]

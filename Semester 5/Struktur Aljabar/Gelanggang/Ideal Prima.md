@@ -4,5 +4,5 @@ Misalkan $R$ adalah suatu gelanggang dan $I \subsetneq$ adalah Ideal Sejati dari
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Ideal Sejati]]
+ * [[Gelanggang]]
+ * [[Ideal Sejati]]

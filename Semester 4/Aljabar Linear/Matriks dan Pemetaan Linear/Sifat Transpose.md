@@ -29,7 +29,7 @@ Karena berlaku untuk setiap entri $(i, j)$, maka terbukti $(\mathbf{AB})^T = \ma
 
 ***
 ## Definition Used
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Matriks Transpose]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Operasi Matriks]]
+ * [[Matriks]]
+ * [[Matriks Transpose]]
+ * [[Gelanggang Komutatif]]
+ * [[Operasi Matriks]]

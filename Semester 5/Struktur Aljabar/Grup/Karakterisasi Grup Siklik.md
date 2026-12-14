@@ -8,19 +8,19 @@ $$
 ***
 ## Bukti
 ### $\Rightarrow$
-Misalkan $G = \left< a \right>$ grup siklik. Berdasarkan [[Semester 5/Struktur Aljabar/Grup/Order Unsur Pembangun|Teorema]], maka $\text{ord}(a) = \text{ord}(G)$. Terbukti.
+Misalkan $G = \left< a \right>$ grup siklik. Berdasarkan [[Order Unsur Pembangun|Teorema]], maka $\text{ord}(a) = \text{ord}(G)$. Terbukti.
 
 ### $\Leftarrow$
 Misalkan terdapat $a \in G$ sehingga $\text{ord}(a) = \text{ord}(G) = k$. Tinjau
 $$
 \left< a \right>  = \{ e, a, a^2, \dots, a^{k-1} \}
 $$
-Jelas bahwa $\left< a \right> \subseteq G$. [[Semester 5/Struktur Aljabar/Grup/Order Unsur Pembangun|Karena]] $|a| = k = |G| < \infty$ maka $\left< a \right> = G$. Terbukti $G$ adalah grup siklik.
+Jelas bahwa $\left< a \right> \subseteq G$. [[Order Unsur Pembangun|Karena]] $|a| = k = |G| < \infty$ maka $\left< a \right> = G$. Terbukti $G$ adalah grup siklik.
 
 ***
 
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Grup Siklik]]
- * [[Semester 5/Struktur Aljabar/Grup/Orde Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Order Unsur Grup]]
+ * [[Grup]]
+ * [[Grup Siklik]]
+ * [[Orde Grup]]
+ * [[Order Unsur Grup]]

@@ -37,6 +37,6 @@ $$
 Terbukti $\mathbb{Z}_{n}$ membentuk grup komutatif.
 ***
 ## Definition Used 
- * [[Semester 4/Struktur Bilangan Bulat/Struktur Modulo Bilangan/Himpunan Zn]]
- * [[Semester 4/Struktur Bilangan Bulat/Struktur Modulo Bilangan/Operasi di Zn]]
- * [[Semester 5/Struktur Aljabar/Grup/Grup Komutatif]]
+ * [[Himpunan Zn]]
+ * [[Operasi di Zn]]
+ * [[Grup Komutatif]]

@@ -44,6 +44,6 @@ Terbukti terdapat matriks $\mathbf{A_T} \in M_{m \times n}(\mathbb{F})$ sehingga
 
 ***
 ## Definition Used 
- * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor Fn]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Pemetaan Linear]]
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]
+ * [[Ruang Vektor Fn]]
+ * [[Pemetaan Linear]]
+ * [[Matriks]]

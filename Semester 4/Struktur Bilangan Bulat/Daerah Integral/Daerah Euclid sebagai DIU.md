@@ -20,5 +20,5 @@ Berarti, setiap ideal $I$ dari $R$ dapat ditulis sebagai $\langle d \rangle, \qu
 
 ***
 ## Definition Used 
- * [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Daerah Euclid]]
- * [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Daerah Ideal Utama]]
+ * [[Daerah Euclid]]
+ * [[Daerah Ideal Utama]]

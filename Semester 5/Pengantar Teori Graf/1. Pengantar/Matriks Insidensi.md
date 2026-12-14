@@ -11,5 +11,5 @@ $$
 
 ***
 ## Definition Used
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
-* [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]
+* [[Graf]]
+* [[Matriks]]

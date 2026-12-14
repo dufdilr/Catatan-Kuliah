@@ -27,7 +27,7 @@ Jelas $f(a) \in B_Y(f(a), \varepsilon)$. Artinya $a \in f^{-1}\left(B_Y(f(a), \v
 
 ***
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi]]
- * [[Semester 3/Fungsi Real/Topologi/Himpunan Buka]]
- * [[Semester 3/Fungsi Real/Fungsi/Fungsi Kontinu]]
+ * [[Ruang Metrik]]
+ * [[Fungsi]]
+ * [[Himpunan Buka]]
+ * [[Fungsi Kontinu]]

@@ -4,9 +4,9 @@ Misalkan $\mathbb{F}$ adalah suatu lapangan. Maka, $\mathbb{F}$ adalah Ruang Vek
 
 --- 
 ## Bukti
-Jelas dari [[Semester 5/Struktur Aljabar/Lapangan/Lapangan|Aksioma Lapangan]] memenuhi semua [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor|Aksioma Ruang Vektor]].
+Jelas dari [[Lapangan|Aksioma Lapangan]] memenuhi semua [[Ruang Vektor|Aksioma Ruang Vektor]].
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Lapangan/Lapangan]]
- * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
+ * [[Lapangan]]
+ * [[Ruang Vektor]]

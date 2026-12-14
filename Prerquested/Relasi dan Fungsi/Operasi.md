@@ -5,6 +5,6 @@ $$x \circ y$$
 
 ***
 ## Definition Used:
-* [[Prerquested/Naive Set/Himpunan|Himpunan]]
-* [[Prerquested/Relasi dan Fungsi/Fungsi]]
-* [[Prerquested/Relasi dan Fungsi/Perkalian Kartesian]]
+* [[Himpunan]]
+* [[Fungsi]]
+* [[Perkalian Kartesian]]

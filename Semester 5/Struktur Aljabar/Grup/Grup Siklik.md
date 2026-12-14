@@ -11,6 +11,6 @@ $$
 
 ## Definition Used
 
-* [[Semester 5/Struktur Aljabar/Grup/Grup]]
+* [[Grup]]
 
-* [[Semester 5/Struktur Aljabar/Grup/Subgrup Terbangun]]
+* [[Subgrup Terbangun]]

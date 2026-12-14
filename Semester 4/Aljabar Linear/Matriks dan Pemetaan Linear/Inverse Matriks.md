@@ -17,6 +17,6 @@ $$
 $$
 ***
 ## Definition Used 
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Operasi Matriks]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Matriks Identitas dan Matriks Nol]]
+ * [[Matriks]]
+ * [[Operasi Matriks]]
+ * [[Matriks Identitas dan Matriks Nol]]

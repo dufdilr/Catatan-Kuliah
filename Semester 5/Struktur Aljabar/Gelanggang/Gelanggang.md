@@ -10,6 +10,6 @@ Sistem $(R, +, \cdot)$ disebut **gelanggang** jika memenuhi
 ***
 
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Grup Komutatif]]
- * [[Prerquested/Relasi dan Fungsi/Sistem Asosiatif]]
+ * [[Grup]]
+ * [[Grup Komutatif]]
+ * [[Sistem Asosiatif]]

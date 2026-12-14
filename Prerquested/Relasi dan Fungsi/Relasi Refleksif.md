@@ -9,4 +9,4 @@ $$
 
 ***
 ## Defintion Used
-* [[Prerquested/Relasi dan Fungsi/Relasi]]
+* [[Relasi]]

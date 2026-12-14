@@ -1,6 +1,6 @@
 #Teorema 
 
-[[Semester 4/Pengantar Teori Bilangan/Fungsi Aritmatika/Fungsi Mobius]] adalah fungsi [[Semester 4/Pengantar Teori Bilangan/Fungsi Aritmatika/Fungsi Multiplikatif|multiplikatif]]
+[[Fungsi Mobius]] adalah fungsi [[Fungsi Multiplikatif|multiplikatif]]
 
 ---
 ## Bukti
@@ -30,5 +30,5 @@ $$
 Terbukti untuk semua kasus, berlaku $\mu(mn) = \mu(m) \mu(n)$. Berarti fungsi mobius adalah **fungsi multiplikatif**.
 ***
 ## Definition Used 
- * [[Semester 4/Pengantar Teori Bilangan/Fungsi Aritmatika/Fungsi Mobius]]
- * [[Semester 4/Pengantar Teori Bilangan/Fungsi Aritmatika/Fungsi Multiplikatif]]
+ * [[Fungsi Mobius]]
+ * [[Fungsi Multiplikatif]]

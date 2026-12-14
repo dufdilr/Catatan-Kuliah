@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "9240f9b6c6e1562a",
+        "id": "3839782c34c645e2",
         "type": "tabs",
         "children": [
           {
-            "id": "2c5774ea9b8c56b9",
+            "id": "a18662b259b3efa7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Semester 5/Pengantar Optimasi/Pengantar/Hyperplane.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Hyperplane"
+              "title": "New tab"
             }
           }
         ]
@@ -55,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "obsi",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -77,6 +73,22 @@
               },
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
+            }
+          }
+        ]
+      },
+      {
+        "id": "15fea4bf6e63ac5d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2c5774ea9b8c56b9",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -200,15 +212,22 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "bf5c782275a06eb8",
+  "active": "2c5774ea9b8c56b9",
   "lastOpenFiles": [
+    "Semester 5/Pengantar Optimasi/Pengantar/Hyperplane.md",
+    "Semester 4/Struktur Bilangan Bulat/Daerah Integral/sedH1clwe",
+    "Semester 4/Pengantar Teori Bilangan/sedUQArE2",
+    "Semester 4/Aljabar Linear/Ruang Vektor Umum/sed7kxmpV",
+    "Semester 3/Fungsi Real/Topologi/sedsUodwe",
+    "Semester 3/Fungsi Real/Topologi/sed0IuoxH",
+    "Semester 3/Fungsi Real/Topologi/sedamVdQV",
+    "Semester 3/Fungsi Real/Ruang Lengkap/sed9qga5t",
+    "Semester 3/Fungsi Real/Ruang Lengkap/sedOTrFEA",
+    "Semester 3/Fungsi Real/Ruang Lengkap/sedHFHBTo",
+    "Semester 3/Fungsi Real/Ruang Lengkap/sedpbmIxr",
     "Semester 5/Pengantar Optimasi/Pengantar/Half Space.md",
     "Semester 5/Pengantar Optimasi/Pengantar/Bentuk Baku dan Kanonik.md",
     "Buat Backup/Semester 5/Pengantar Optimasi/Pengantar/Program Linear.md",
-    "Buat Backup/Semester 5/Pengantar Optimasi/Pengantar",
-    "Buat Backup/Semester 5/Pengantar Optimasi",
-    "Buat Backup/Semester 5",
-    "Buat Backup",
     "Aksioma Himpunan.md",
     "Bilangan Kompleks.md",
     "Lapangan Bilangan Kompleks.md",

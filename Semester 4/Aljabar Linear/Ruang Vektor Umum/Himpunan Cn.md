@@ -6,6 +6,6 @@ $$
 $$
 Himpunan $\mathbb{C}^n$ adalah kasus khusus dari $\mathbb{F}^n$ dengan [[Lapangan Bilangan Kompleks]]
 ## Definition Used
-* [[Semester 5/Struktur Aljabar/Lapangan/Lapangan]]
-* [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Himpunan Fn]]
+* [[Lapangan]]
+* [[Himpunan Fn]]
 * [[Bilangan Kompleks]]

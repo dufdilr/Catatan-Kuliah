@@ -44,6 +44,6 @@ Himpunan $\mathbb{R}$ dilengkapi dengan operasi $+$ dan $\times$ didefinisikan s
 ***
 
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Lapangan/Lapangan]]
- * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Himpunan Terbatas di Bawah]]
- * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Infimum]]
+ * [[Lapangan]]
+ * [[Himpunan Terbatas di Bawah]]
+ * [[Infimum]]

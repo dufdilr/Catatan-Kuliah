@@ -7,7 +7,7 @@ $$
 
 ---
 ## Bukti
-Perhatikan bahwa berdasarkan [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Dekomposisi Perkalian Matriks]] dan [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Matriks dari Pemetaan Linear Fn]] maka
+Perhatikan bahwa berdasarkan [[Dekomposisi Perkalian Matriks]] dan [[Matriks dari Pemetaan Linear Fn]] maka
 $$
 \begin{align*}
 \mathbf{A_TS} &= 
@@ -33,6 +33,6 @@ Terbukti.
 
 ***
 ## Definition Used 
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Matriks dari Pemetaan Linear Fn]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Komposisi Pemetaan Linear]]
+ * [[Matriks]]
+ * [[Matriks dari Pemetaan Linear Fn]]
+ * [[Komposisi Pemetaan Linear]]

@@ -4,5 +4,5 @@ Suatu graf $G(V, E, \phi)$ disebut sebagai **graf bipartit** jika terdapat $X, Y
 
 ***
 ## Definition Used
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
-* [[Prerquested/Naive Set/Partisi Himpunan]]
+* [[Graf]]
+* [[Partisi Himpunan]]

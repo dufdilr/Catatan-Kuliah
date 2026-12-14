@@ -7,5 +7,5 @@ Jika barisan $(x_n)$ konvergen ke $x$ maka dapat dituliskan $x_n \to x$.
 
 ***
 ## Definition used:
-* [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik| Ruang Metrik]]
-* [[Semester 3/Fungsi Real/Barisan/Barisan (Metrik)]]
+* [[Ruang Metrik| Ruang Metrik]]
+* [[Barisan (Metrik)]]

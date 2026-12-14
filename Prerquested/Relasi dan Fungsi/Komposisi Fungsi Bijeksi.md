@@ -21,6 +21,6 @@ Karena $g \circ f$ bersifat injektif dan surjektif maka $g \circ f$ juga bersifa
 
 ***
 ## Definition Used 
- * [[Prerquested/Naive Set/Himpunan]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi Bijektif]]
- * [[Prerquested/Relasi dan Fungsi/Komposisi Fungsi]]
+ * [[Himpunan]]
+ * [[Fungsi Bijektif]]
+ * [[Komposisi Fungsi]]

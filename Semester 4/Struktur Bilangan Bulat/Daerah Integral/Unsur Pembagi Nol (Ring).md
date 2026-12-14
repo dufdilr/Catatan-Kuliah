@@ -14,6 +14,6 @@ Jika $R$ gelanggang komutatif maka kita sebut **pembagi nol** jika memenuhi sala
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Keterbagian (Ring)]]
+ * [[Gelanggang]]
+ * [[Gelanggang Komutatif]]
+ * [[Keterbagian (Ring)]]

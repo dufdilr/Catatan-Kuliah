@@ -10,6 +10,6 @@ Untuk setiap $a, b, c \in A$, jika $aRb$ dan $bRc$ maka $aRc$
 
 ***
 ## Definition Used
-* [[Prerquested/Relasi dan Fungsi/Relasi Refleksif]]
-* [[Prerquested/Relasi dan Fungsi/Relasi Simetris]]
-* [[Prerquested/Relasi dan Fungsi/Relasi Transitif]]
+* [[Relasi Refleksif]]
+* [[Relasi Simetris]]
+* [[Relasi Transitif]]

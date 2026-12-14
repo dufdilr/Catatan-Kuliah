@@ -23,7 +23,7 @@ Terbukti $T^{-1}$ juga pemetaan Linear.
 
 ***
 ## Definition Used 
- * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi Bijektif]]
+ * [[Ruang Vektor]]
+ * [[Fungsi Bijektif]]
  
 

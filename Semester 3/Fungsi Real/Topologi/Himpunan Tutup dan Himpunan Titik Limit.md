@@ -18,6 +18,6 @@ Terbukti bahwa $A$ himpunan tutup.
 
 ***
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Semester 3/Fungsi Real/Topologi/Himpunan Tutup]]
- * [[Semester 3/Fungsi Real/Topologi/Titik Limit|Titik Limit]]
+ * [[Ruang Metrik]]
+ * [[Himpunan Tutup]]
+ * [[Titik Limit]]

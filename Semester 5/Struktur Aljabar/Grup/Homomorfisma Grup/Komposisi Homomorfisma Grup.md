@@ -15,6 +15,6 @@ Maka $g \circ f$ adalah homomorfisma grup.
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Homomorfisma Grup/Homomorfisma (Grup)]]
- * [[Prerquested/Relasi dan Fungsi/Komposisi Fungsi]]
+ * [[Grup]]
+ * [[Homomorfisma (Grup)]]
+ * [[Komposisi Fungsi]]

@@ -19,4 +19,4 @@ $$
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup Permutasi/Permutasi-n]]
+ * [[Permutasi-n]]

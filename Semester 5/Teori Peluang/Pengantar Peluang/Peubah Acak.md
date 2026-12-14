@@ -6,7 +6,7 @@ Jika $\text{Im}(X)$ adalah himpunan terhitung maka $X$ disebut sebagai **peubah 
 
 ***
 ## Definition Used
-* [[Prerquested/Relasi dan Fungsi/Fungsi]]
-* [[Semester 5/Teori Peluang/Pengantar Peluang/Ruang Peluang]]
-* [[Prerquested/Naive Set/Himpunan]]
-* [[Prerquested/Naive Set/Himpunan Terhitung]]
+* [[Fungsi]]
+* [[Ruang Peluang]]
+* [[Himpunan]]
+* [[Himpunan Terhitung]]

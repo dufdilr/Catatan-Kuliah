@@ -21,6 +21,6 @@ Maka $(x_n) \subseteq \mathbb{X}$ adalah barisan cauchy. ■
 
 ***
 ## Definition Used
-* [[Semester 3/Fungsi Real/Barisan/Barisan (Metrik)]]
-* [[Semester 3/Fungsi Real/Barisan/Barisan Konvergen (Metrik)|Barisan Konvergen (Metrik)]]
-* [[Semester 3/Fungsi Real/Barisan/Barisan Cauchy (Metrik)]]
+* [[Barisan (Metrik)]]
+* [[Barisan Konvergen (Metrik)]]
+* [[Barisan Cauchy (Metrik)]]

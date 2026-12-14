@@ -6,7 +6,7 @@ $$
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup]]
- * [[Semester 5/Struktur Aljabar/Grup/Subgrup]]
- * [[Semester 5/Struktur Aljabar/Grup/Teorema Lagrange/Himpunan Hasil Bagi]]
- * [[Prerquested/Naive Set/Kardinalitas Himpunan]]
+ * [[Grup]]
+ * [[Subgrup]]
+ * [[Himpunan Hasil Bagi]]
+ * [[Kardinalitas Himpunan]]

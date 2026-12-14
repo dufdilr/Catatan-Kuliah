@@ -4,4 +4,4 @@ Misalkan $(G, *)$ suatu grup dan subhimpunan tak-kosong $H \subseteq G$. $H$ dis
 
 ***
 ## Definition Used
-* [[Semester 5/Struktur Aljabar/Grup/Grup]]
+* [[Grup]]

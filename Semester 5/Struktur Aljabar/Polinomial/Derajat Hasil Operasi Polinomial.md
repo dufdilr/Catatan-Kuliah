@@ -58,6 +58,6 @@ Terbukti.
 
 ***
 ## Definition Used 
- * [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Daerah Integral]]
- * [[Semester 5/Struktur Aljabar/Polinomial/Gelanggang Polinomial]]
- * [[Semester 5/Struktur Aljabar/Polinomial/Polinomial]]
+ * [[Daerah Integral]]
+ * [[Gelanggang Polinomial]]
+ * [[Polinomial]]

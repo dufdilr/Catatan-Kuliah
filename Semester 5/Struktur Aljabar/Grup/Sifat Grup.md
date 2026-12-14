@@ -49,4 +49,4 @@ Misalkan $a, b \in G$
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup]]
+ * [[Grup]]

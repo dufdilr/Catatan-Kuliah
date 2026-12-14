@@ -9,5 +9,5 @@ Kemudian $(X, d)$ disebut **ruang metrik**.
 
 ***
 ## Definition Used 
- * [[Prerquested/Naive Set/Himpunan]]
+ * [[Himpunan]]
 

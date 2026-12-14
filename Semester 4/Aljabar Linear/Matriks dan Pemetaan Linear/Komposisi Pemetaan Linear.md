@@ -21,6 +21,6 @@ Terbukti $ST$ juga pemetaan linear.
 
 ***
 ## Definition Used 
- * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Pemetaan Linear]]
- * [[Prerquested/Relasi dan Fungsi/Komposisi Fungsi]]
+ * [[Ruang Vektor]]
+ * [[Pemetaan Linear]]
+ * [[Komposisi Fungsi]]

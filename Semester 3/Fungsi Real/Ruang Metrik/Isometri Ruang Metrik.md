@@ -6,5 +6,5 @@ $$\forall x, y \in X: \quad d_X(x, y) = d_Y(f(x), f(y))$$
 ---
 
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi]]
+ * [[Ruang Metrik]]
+ * [[Fungsi]]

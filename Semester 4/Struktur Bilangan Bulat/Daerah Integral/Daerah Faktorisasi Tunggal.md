@@ -8,8 +8,8 @@ dengan $v$ unit dan $q_i$ prima maka $n = m$ dan $p_i \sim q_{\sigma(i)}$ untuk 
 
 ***
 ## Definition Used 
- * [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Daerah Integral]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Unsur Unit (Ring)]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Unsur Prima (Ring)]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Unsur Sekawan (Ring)]]
- * [[Semester 5/Struktur Aljabar/Grup/Grup Permutasi/Permutasi-n]]
+ * [[Daerah Integral]]
+ * [[Unsur Unit (Ring)]]
+ * [[Unsur Prima (Ring)]]
+ * [[Unsur Sekawan (Ring)]]
+ * [[Permutasi-n]]

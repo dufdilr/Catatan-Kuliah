@@ -27,5 +27,5 @@ Karena hal ini berlaku untuk setiap $j = 1, \dots, k$, maka terbukti $\mathbf{AB
 
 ***
 ## Definition Used 
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Operasi Matriks]]
+ * [[Matriks]]
+ * [[Operasi Matriks]]

@@ -11,4 +11,4 @@ $$
 
 ***
 ## Definition Used 
- * [[Prerquested/Relasi dan Fungsi/Fungsi]]
+ * [[Fungsi]]

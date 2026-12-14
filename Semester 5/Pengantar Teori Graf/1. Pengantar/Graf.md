@@ -13,6 +13,6 @@ Lebih lanjut, misalkan $G(V, E, \phi)$ suatu graf maka didefinisikan
 
 ***
 ## Definition Used:
-* [[Prerquested/Naive Set/Himpunan]]
-* [[Prerquested/Relasi dan Fungsi/Fungsi]]
-* [[Prerquested/Naive Set/Kardinalitas Himpunan]]
+* [[Himpunan]]
+* [[Fungsi]]
+* [[Kardinalitas Himpunan]]

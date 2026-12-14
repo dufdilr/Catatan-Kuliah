@@ -11,5 +11,5 @@ Jika $V = W$ maka dinotasikan sebagai $\mathcal{L}(V) = \mathcal{L}(V, V)$.
 
 ***
 ## Definition Used 
- * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi]]
+ * [[Ruang Vektor]]
+ * [[Fungsi]]

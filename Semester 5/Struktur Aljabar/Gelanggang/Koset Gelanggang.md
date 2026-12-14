@@ -7,6 +7,6 @@ $$
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Ideal (Ring)]]
- * [[Semester 5/Struktur Aljabar/Grup/Teorema Lagrange/Relasi Subgrup]]
+ * [[Gelanggang]]
+ * [[Ideal (Ring)]]
+ * [[Relasi Subgrup]]

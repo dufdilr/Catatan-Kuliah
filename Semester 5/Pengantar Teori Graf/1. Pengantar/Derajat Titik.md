@@ -17,5 +17,5 @@ $$
 
 ***
 ## Definition Used
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf]]
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Tetangga dan Insiden]]
+* [[Graf]]
+* [[Tetangga dan Insiden]]

@@ -12,6 +12,6 @@ Untuk kedua kasus terjadi kontradiksi. Artinya, pengandaian salah. Terbukti seti
 
 ***
 ## Definition Used
-* [[Semester 5/Pengantar Teori Graf/2. Tree/Pohon (Graf)]]
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Graf Sederhana]]
-* [[Semester 5/Pengantar Teori Graf/1. Pengantar/Loop dan Multiple Edges]]
+* [[Pohon (Graf)]]
+* [[Graf Sederhana]]
+* [[Loop dan Multiple Edges]]

@@ -9,6 +9,6 @@ P\left(\bigcup_{i}A_{i}\right) = \sum_{{i}} P(A_{i})
 $$
 ***
 ## Definition Used:
-* [[Semester 5/Teori Peluang/Pengantar Peluang/Aljabar Sigma]]
-* [[Prerquested/Naive Set/Himpunan Terhitung]]
-* [[Prerquested/Naive Set/Himpunan Saling Lepas]]
+* [[Aljabar Sigma]]
+* [[Himpunan Terhitung]]
+* [[Himpunan Saling Lepas]]

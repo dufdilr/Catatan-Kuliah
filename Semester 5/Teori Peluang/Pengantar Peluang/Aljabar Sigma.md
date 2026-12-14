@@ -10,5 +10,5 @@ $$
 
 ***
 ## Definition Used:
-* [[Prerquested/Naive Set/Himpunan]]
-* [[Semester 5/Teori Peluang/Pengantar Peluang/Aljabar (Ukuran)]]
+* [[Himpunan]]
+* [[Aljabar (Ukuran)]]

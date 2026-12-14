@@ -7,5 +7,5 @@ $$
 
 ***
 ## Definition Used
-* [[Semester 5/Teori Peluang/Pengantar Peluang/Ruang Peluang]]
-* [[Semester 5/Teori Peluang/Pengantar Peluang/Peubah Acak]]
+* [[Ruang Peluang]]
+* [[Peubah Acak]]

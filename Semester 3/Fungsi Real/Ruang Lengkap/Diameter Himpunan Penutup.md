@@ -17,5 +17,5 @@ Terbukti bahwa $\text{diam}(F) = \text{diam}(\overline{F})$
 
 ***
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Semester 3/Fungsi Real/Ruang Metrik/Diameter Himpunan]]
+ * [[Ruang Metrik]]
+ * [[Diameter Himpunan]]

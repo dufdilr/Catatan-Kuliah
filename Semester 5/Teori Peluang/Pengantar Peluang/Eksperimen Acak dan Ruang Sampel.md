@@ -9,4 +9,4 @@ Himpunan hasil dari eksperimen acak disebut sebagai **Ruang Sampel**
 
 ***
 ## Definition Used
-* [[Prerquested/Naive Set/Himpunan]]
+* [[Himpunan]]

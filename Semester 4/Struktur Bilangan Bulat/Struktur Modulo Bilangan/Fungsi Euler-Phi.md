@@ -7,5 +7,5 @@ $$
 $$
 ***
 ## Definition Used:
-* [[Semester 4/Struktur Bilangan Bulat/Struktur Modulo Bilangan/Himpunan Un]]
-* [[Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Relatif Prima]]
+* [[Himpunan Un]]
+* [[Relatif Prima]]

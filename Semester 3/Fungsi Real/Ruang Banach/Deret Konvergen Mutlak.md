@@ -13,5 +13,5 @@ adalah deret konvergen.
 
 ***
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Banach/Deret Konvergen]]
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Bernorm]]
+ * [[Deret Konvergen]]
+ * [[Ruang Bernorm]]

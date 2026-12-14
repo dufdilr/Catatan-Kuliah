@@ -9,5 +9,5 @@ $$
 ***
 
 ## Definition Used
-* [[Semester 5/Teori Peluang/Pengantar Peluang/Peubah Acak Kontinu]]
-* [[Semester 5/Teori Peluang/Pengantar Peluang/Fungsi Peluang]]
+* [[Peubah Acak Kontinu]]
+* [[Fungsi Peluang]]

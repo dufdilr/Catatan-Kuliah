@@ -9,6 +9,6 @@ Apabila terdapat isomorfisma ruang vektor dari $V$ ke $W$ maka $V$ dan $W$ diseb
 
 ***
 ## Definition Used 
- * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Pemetaan Linear]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi Bijektif]]
+ * [[Ruang Vektor]]
+ * [[Pemetaan Linear]]
+ * [[Fungsi Bijektif]]

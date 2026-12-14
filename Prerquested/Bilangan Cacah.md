@@ -7,5 +7,5 @@ $$
 
 ***
 ## Definition Used
-* [[Prerquested/Bilangan Asli]]
-* [[Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Aksioma Bilangan Bulat]]
+* [[Bilangan Asli]]
+* [[Aksioma Bilangan Bulat]]

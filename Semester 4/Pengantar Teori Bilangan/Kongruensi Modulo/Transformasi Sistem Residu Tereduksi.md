@@ -5,9 +5,9 @@ $H$ membentuk Sistem Residu Tereduksi modulo $n$ jika dan hanya jika $(a, n) = 1
 
 ---
 ## Bukti
-Serupa dengan Bukti [[Semester 4/Struktur Bilangan Bulat/Struktur Modulo Bilangan/Teorema Relatif Prima dengan Un]]
+Serupa dengan Bukti [[Teorema Relatif Prima dengan Un]]
 
 ***
 ## Definition Used 
- * [[Semester 4/Pengantar Teori Bilangan/Kongruensi Modulo/Sistem Residu Tereduksi]]
- * [[Semester 4/Struktur Bilangan Bulat/Struktur Modulo Bilangan/Kongruensi Modulo]]
+ * [[Sistem Residu Tereduksi]]
+ * [[Kongruensi Modulo]]

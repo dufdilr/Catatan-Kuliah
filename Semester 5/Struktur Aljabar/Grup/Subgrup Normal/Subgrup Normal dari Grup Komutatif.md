@@ -8,10 +8,10 @@ Misalkan $G$ adalah grup komutatif dan $H \le G$. Ambil $g \in G$ dan $h \in G$.
 $$
 ghg^{-1} = gg^{-1}h = h \in H
 $$
-Per definisi [[Semester 5/Struktur Aljabar/Grup/Subgrup Normal/Subgrup Normal]] maka $H \unlhd G$.
+Per definisi [[Subgrup Normal]] maka $H \unlhd G$.
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Grup/Grup Komutatif]]
- * [[Semester 5/Struktur Aljabar/Grup/Subgrup]]
- * [[Semester 5/Struktur Aljabar/Grup/Subgrup Normal/Subgrup Normal]]
+ * [[Grup Komutatif]]
+ * [[Subgrup]]
+ * [[Subgrup Normal]]

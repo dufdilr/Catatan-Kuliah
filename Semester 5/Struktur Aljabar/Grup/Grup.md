@@ -7,5 +7,5 @@ Suatu sistem $(G, *)$ disebut **grup** jika
 
 ***
 ## Definition Used:
-* [[Prerquested/Relasi dan Fungsi/Sistem]]
+* [[Sistem]]
 

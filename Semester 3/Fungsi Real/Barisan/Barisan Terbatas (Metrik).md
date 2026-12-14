@@ -6,5 +6,5 @@ Artinya, semua anggota barisan tersebut berada di dalam sebuah bola dengan pusat
 
 ***
 ## Definition Used:
-* [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
-* [[Semester 3/Fungsi Real/Barisan/Barisan (Metrik)]]
+* [[Ruang Metrik]]
+* [[Barisan (Metrik)]]

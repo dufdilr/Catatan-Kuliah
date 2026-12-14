@@ -10,6 +10,6 @@ Kemudian, jika terdapat fungsi isomorfisma dari gelanggang $R_1$ ke gelanggang $
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Homomorfisma (Ring)]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi Bijektif]]
+ * [[Gelanggang]]
+ * [[Homomorfisma (Ring)]]
+ * [[Fungsi Bijektif]]

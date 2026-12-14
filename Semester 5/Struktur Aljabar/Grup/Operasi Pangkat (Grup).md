@@ -36,9 +36,9 @@ Jelas bahwa
 $$
 a^m * a^{-m} = a^0 = e
 $$
-Berdasarkan [[Semester 5/Struktur Aljabar/Grup/Sifat Grup|Sifat Ketunggalan Identitas]] maka terbukti $(a^m)^{-1} = a^{-m}$.
+Berdasarkan [[Sifat Grup|Sifat Ketunggalan Identitas]] maka terbukti $(a^m)^{-1} = a^{-m}$.
 
 ***
 ## Definition Used
-* [[Semester 5/Struktur Aljabar/Grup/Grup]]
-* [[Semester 5/Struktur Aljabar/Grup/Pangkat (Grup)]]
+* [[Grup]]
+* [[Pangkat (Grup)]]

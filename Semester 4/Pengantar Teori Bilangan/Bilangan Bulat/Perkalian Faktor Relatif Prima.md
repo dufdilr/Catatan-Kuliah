@@ -5,7 +5,7 @@ Jika $a, b, n \in \mathbb{Z}$ dengan $(a, b) = 1$ dan $a \mid n$ serta $b \mid n
 ---
 ## Bukti
 
-Berdasarkan [[Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Teorema Bezout]] maka terdapat $p, q \in \mathbb{Z}$ sedemikian sehingga
+Berdasarkan [[Teorema Bezout]] maka terdapat $p, q \in \mathbb{Z}$ sedemikian sehingga
 $$
 ap + bq = 1 \quad\implies\quad apn + bqn = n
 $$
@@ -17,5 +17,5 @@ Terbukti $ab \mid n$
 
 ***
 ## Definition Used 
- * [[Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Faktor Persekutuan Terbesar]]
- * [[Semester 4/Pengantar Teori Bilangan/Bilangan Bulat/Keterbagian]]
+ * [[Faktor Persekutuan Terbesar]]
+ * [[Keterbagian]]

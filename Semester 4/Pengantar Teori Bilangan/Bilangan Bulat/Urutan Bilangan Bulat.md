@@ -16,7 +16,7 @@ Lebih lanjut, $(\mathbb{N}, \le)$ membentuk *urutan parsial*.
 
 ---
 ## Bukti
-Serupa dengan bukti [[Semester 5/Pengantar Analisis Real/Bilangan Real/Urutan Bilangan Real]]
+Serupa dengan bukti [[Urutan Bilangan Real]]
 ### Refleksif
 Ambil $a \in \mathbb{R}$. Jelas $a-a = 0 \in \mathbb{N}_{0}$. Maka $a \le a$. Terbukti $\le$ refleksif.
 
@@ -31,5 +31,5 @@ $$
 Berarti $a \le c$. Terbukti $\le$ bersifat transitif.
 ***
 ## Definition Used 
- * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Aksioma Bilangan Real]]
- * [[Prerquested/Relasi dan Fungsi/Relasi Urutan Parsial]]
+ * [[Aksioma Bilangan Real]]
+ * [[Relasi Urutan Parsial]]

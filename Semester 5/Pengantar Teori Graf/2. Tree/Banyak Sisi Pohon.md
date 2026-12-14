@@ -18,7 +18,7 @@ Asumsikan untuk suatu bilangan asli $k$, $P(k)$ bernilai benar. Artinya, setiap 
 
   
 
-Misalkan $T$ suatu pohon dengan $k+1$ titik. Pilih sembarang $u$ [[Semester 5/Pengantar Teori Graf/2. Tree/Daun pada Pohon]] $T$. Tinjau
+Misalkan $T$ suatu pohon dengan $k+1$ titik. Pilih sembarang $u$ [[Daun pada Pohon]] $T$. Tinjau
 
 $$
 
@@ -46,7 +46,7 @@ Artinya $T$ memiliki $k$ sisi. Terbukti $P(k+1)$ benar.
 
   
 
-Berdasarkan [[Prerquested/Prinsip Induksi Matematika]] terbukti $P(n)$ benar untuk setiap bilangan asli $n$.
+Berdasarkan [[Prinsip Induksi Matematika]] terbukti $P(n)$ benar untuk setiap bilangan asli $n$.
 
   
   
@@ -55,6 +55,6 @@ Berdasarkan [[Prerquested/Prinsip Induksi Matematika]] terbukti $P(n)$ benar unt
 
 ## Definition Used
 
-* [[Semester 5/Pengantar Teori Graf/2. Tree/Pohon (Graf)]]
+* [[Pohon (Graf)]]
 
-* [[Semester 5/Pengantar Teori Graf/2. Tree/Daun (Graf)]]
+* [[Daun (Graf)]]

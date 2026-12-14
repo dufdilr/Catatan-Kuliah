@@ -8,8 +8,8 @@ $$\lim_{x \to c} f(x)=\lim_{n\to\infty} \lim_{x \to c} f_n(x)$$
 
 ***
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Semester 3/Fungsi Real/Fungsi/Barisan Fungsi Konvergen Seragam]]
- * [[Semester 3/Fungsi Real/Fungsi/Fungsi Kontinu]]
- * [[Semester 3/Fungsi Real/Fungsi/Limit Fungsi]]
- * [[Semester 3/Fungsi Real/Barisan/Barisan Konvergen (Metrik)|Barisan Konvergen (Metrik)]]
+ * [[Ruang Metrik]]
+ * [[Barisan Fungsi Konvergen Seragam]]
+ * [[Fungsi Kontinu]]
+ * [[Limit Fungsi]]
+ * [[Barisan Konvergen (Metrik)]]

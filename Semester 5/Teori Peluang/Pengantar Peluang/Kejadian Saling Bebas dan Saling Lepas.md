@@ -13,4 +13,4 @@ $$
 
 ***
 ## Definition Used
-* [[Semester 5/Teori Peluang/Pengantar Peluang/Ruang Peluang]]
+* [[Ruang Peluang]]

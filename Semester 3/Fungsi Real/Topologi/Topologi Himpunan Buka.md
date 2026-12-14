@@ -31,5 +31,5 @@ Misalkan $(X, d)$ ruang metrik
 
 ***
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Semester 3/Fungsi Real/Topologi/Himpunan Buka]]
+ * [[Ruang Metrik]]
+ * [[Himpunan Buka]]

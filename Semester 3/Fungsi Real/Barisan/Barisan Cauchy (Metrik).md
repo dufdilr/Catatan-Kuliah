@@ -5,5 +5,5 @@ $$\forall\varepsilon >0, \ \exists N \in \mathbb{N}\ \text{ sehingga }\ \forall 
 
 ***
 ## Definition Used:
-* [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
-* [[Semester 3/Fungsi Real/Barisan/Barisan (Metrik)]]
+* [[Ruang Metrik]]
+* [[Barisan (Metrik)]]

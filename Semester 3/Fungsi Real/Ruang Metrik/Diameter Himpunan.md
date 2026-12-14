@@ -5,5 +5,5 @@ $$\text{diam}(F) := \sup\left\{\ d(x, y)\ \ |\ \ x, y \in F\ \right\}$$
 ***
 
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Supremum]]
+ * [[Ruang Metrik]]
+ * [[Supremum]]

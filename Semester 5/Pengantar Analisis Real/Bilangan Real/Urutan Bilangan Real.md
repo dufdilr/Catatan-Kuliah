@@ -31,5 +31,5 @@ Berarti $a \le c$. Terbukti $\le$ bersifat transitif.
 ***
 
 ## Definition Used 
- * [[Semester 5/Pengantar Analisis Real/Bilangan Real/Aksioma Bilangan Real]]
- * [[Prerquested/Relasi dan Fungsi/Relasi Urutan Parsial]]
+ * [[Aksioma Bilangan Real]]
+ * [[Relasi Urutan Parsial]]

@@ -7,6 +7,6 @@ $$
 
 ***
 ## Definition Used
-* [[Semester 5/Teori Peluang/Pengantar Peluang/Ruang Peluang]]
-* [[Semester 5/Teori Peluang/Pengantar Peluang/Peubah Acak]]
-* [[Semester 5/Teori Peluang/Pengantar Peluang/Fungsi Distribusi Kumulatif]]
+* [[Ruang Peluang]]
+* [[Peubah Acak]]
+* [[Fungsi Distribusi Kumulatif]]

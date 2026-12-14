@@ -54,6 +54,6 @@ $$
 
 ***
 ## Definition Used 
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]
- * [[Prerquested/Relasi dan Fungsi/Operasi]]
+ * [[Matriks]]
+ * [[Operasi]]
  

@@ -7,5 +7,5 @@ $$
 
 ***
 ## Definition Used:
-* [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
-* [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Subruang Vektor]]
+* [[Ruang Vektor]]
+* [[Subruang Vektor]]

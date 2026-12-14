@@ -9,6 +9,6 @@ Kemudian, jika terdapat fungsi isomorfisma dari grup $G_1$ ke grup $G_2$ maka $G
 
 ***
 ## Definition Used
-* [[Semester 5/Struktur Aljabar/Grup/Grup]]
-* [[Prerquested/Relasi dan Fungsi/Fungsi]]
-* [[Semester 5/Struktur Aljabar/Grup/Homomorfisma Grup/Homomorfisma (Grup)]]
+* [[Grup]]
+* [[Fungsi]]
+* [[Homomorfisma (Grup)]]

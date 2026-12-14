@@ -18,5 +18,5 @@ $$
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Polinomial/Polinomial]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
+ * [[Polinomial]]
+ * [[Gelanggang Komutatif]]

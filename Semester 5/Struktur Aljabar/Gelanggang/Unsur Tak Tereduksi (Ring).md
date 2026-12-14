@@ -8,6 +8,6 @@ Lebih lanjut, elemen $q$ disebut **unsur tereduksi** jika terdapat $a, b$ bukan 
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Unit]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Unsur Unit (Ring)]]
+ * [[Gelanggang Komutatif]]
+ * [[Gelanggang Unit]]
+ * [[Unsur Unit (Ring)]]

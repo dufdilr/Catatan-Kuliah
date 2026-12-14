@@ -8,7 +8,7 @@ $$
 ## Bukti
 
 ### $\Rightarrow$
-Misalkan $p$ adalah [[Semester 5/Struktur Aljabar/Gelanggang/Unsur Prima (Ring)|unsur prima]] di $R$. Tinjau $\left< p \right>$ [[Semester 5/Struktur Aljabar/Gelanggang/Ideal Utama]] di $R$. 
+Misalkan $p$ adalah [[Unsur Prima (Ring)|unsur prima]] di $R$. Tinjau $\left< p \right>$ [[Ideal Utama]] di $R$. 
 Ambil $x, y \in R$ sehingga $xy \in \left< p \right>$. Artinya, $p \mid xy$. Karena $p$ prima maka $p \mid x$ atau $p \mid y$. Berarti, $x \in \left< p \right>$ atau $y \in \left< p \right>$. 
 Terbukti $\left< p \right>$ adalah ideal prima.
 
@@ -19,7 +19,7 @@ Terbukti, $p$ adalah unsur prima.
 
 ***
 ## Definition Used 
- * [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Daerah Integral]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Unsur Prima (Ring)]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Ideal Prima]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Ideal Utama]]
+ * [[Daerah Integral]]
+ * [[Unsur Prima (Ring)]]
+ * [[Ideal Prima]]
+ * [[Ideal Utama]]

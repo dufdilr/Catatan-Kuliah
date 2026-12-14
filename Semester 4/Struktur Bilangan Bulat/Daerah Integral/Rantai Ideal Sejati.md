@@ -20,5 +20,5 @@ $$\forall\ k \ge n: \quad I_k = I_n \quad $$
 
 ***
 ## Definition Used 
- * [[Semester 4/Struktur Bilangan Bulat/Daerah Integral/Daerah Ideal Utama]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Ideal Sejati]]
+ * [[Daerah Ideal Utama]]
+ * [[Ideal Sejati]]

@@ -186,6 +186,6 @@ $$
 
 ***
 ## Definition Used
- * [[Semester 5/Struktur Aljabar/Gelanggang/Bilangan Bulat Gauss]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Komutatif]]
+ * [[Bilangan Bulat Gauss]]
+ * [[Gelanggang Komutatif]]
  

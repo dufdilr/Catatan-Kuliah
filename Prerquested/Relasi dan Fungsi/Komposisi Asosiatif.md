@@ -7,6 +7,6 @@ Komposisi fungsi bersifat asosiatif
 
 ***
 ## Definition Used 
- * [[Prerquested/Relasi dan Fungsi/Fungsi]]
- * [[Prerquested/Relasi dan Fungsi/Komposisi Fungsi]]
- * [[Prerquested/Relasi dan Fungsi/Sistem Asosiatif]]
+ * [[Fungsi]]
+ * [[Komposisi Fungsi]]
+ * [[Sistem Asosiatif]]

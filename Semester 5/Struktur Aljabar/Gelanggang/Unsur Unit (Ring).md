@@ -12,4 +12,4 @@ $$
 ***
 
 ## Definition Used
-* [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang Unit]]
+* [[Gelanggang Unit]]

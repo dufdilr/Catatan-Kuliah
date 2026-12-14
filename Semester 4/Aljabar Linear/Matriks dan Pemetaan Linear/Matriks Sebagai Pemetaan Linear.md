@@ -8,11 +8,11 @@ untuk setiap $v \in \mathbb{F}^n$ dengan $\mathbf{A}v$ adalah perkalian matriks 
 
 ---
 ## Bukti
-Jelas berdasarkan [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Sifat Operasi Matriks]]
+Jelas berdasarkan [[Sifat Operasi Matriks]]
 
 ***
 ## Definition Used 
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Matriks]]
- * [[Semester 3/Aljabar Linier Elementer/SPL dan Matriks/Operasi Matriks]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Pemetaan Linear]]
- * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor Fn]]
+ * [[Matriks]]
+ * [[Operasi Matriks]]
+ * [[Pemetaan Linear]]
+ * [[Ruang Vektor Fn]]

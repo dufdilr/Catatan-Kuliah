@@ -12,5 +12,5 @@ $$
 
 ***
 ## Definition Used:
-* [[Prerquested/Naive Set/Himpunan]]
-* [[Prerquested/Relasi dan Fungsi/Fungsi Bijektif]]
+* [[Himpunan]]
+* [[Fungsi Bijektif]]

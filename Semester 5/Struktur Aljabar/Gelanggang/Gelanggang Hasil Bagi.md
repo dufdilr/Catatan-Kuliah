@@ -104,6 +104,6 @@ Per definisi, karena semua aksioma terpenuhi, terbukti $R/I$ membentuk struktur 
 
 ***
 ## Definition Used 
- * [[Semester 5/Struktur Aljabar/Gelanggang/Gelanggang]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Ideal (Ring)]]
- * [[Semester 5/Struktur Aljabar/Gelanggang/Koset Gelanggang]]
+ * [[Gelanggang]]
+ * [[Ideal (Ring)]]
+ * [[Koset Gelanggang]]

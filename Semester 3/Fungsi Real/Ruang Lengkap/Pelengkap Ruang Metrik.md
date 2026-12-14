@@ -6,6 +6,6 @@ Misalkan $X$ suatu ruang metrik. $Y$ dikatakan **pelengkap** ruang metrik dari $
 
 ***
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Lengkap/Ruang Metrik Lengkap]]
- * [[Semester 3/Fungsi Real/Ruang Metrik/Isometri Ruang Metrik]]
- * [[Semester 3/Fungsi Real/Topologi/Penutup Himpunan]]
+ * [[Ruang Metrik Lengkap]]
+ * [[Isometri Ruang Metrik]]
+ * [[Penutup Himpunan]]

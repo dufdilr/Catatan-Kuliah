@@ -6,15 +6,15 @@ $$
 
 ---
 ## Bukti
-Perhatikan bahwa berdasarkan [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Pemetaan Linear Vektor Nol|teorema]] berlaku
+Perhatikan bahwa berdasarkan [[Pemetaan Linear Vektor Nol|teorema]] berlaku
 $$
 \begin{align*}
 T(v) + T(-v) = T(v+(-v)) = T(\mathbf{0_V}) = \mathbf{0_W}
 \end{align*}
 $$
-Berdasarkan [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Sifat Ruang Vektor#^c6107a|Ketunggalan Inverse Penjumlahan]] maka $T(-v) = -T(v)$
+Berdasarkan [[Sifat Ruang Vektor#^c6107a|Ketunggalan Inverse Penjumlahan]] maka $T(-v) = -T(v)$
 
 ***
 ## Definition Used 
- * [[Semester 4/Aljabar Linear/Ruang Vektor Umum/Ruang Vektor]]
- * [[Semester 4/Aljabar Linear/Matriks dan Pemetaan Linear/Pemetaan Linear]]
+ * [[Ruang Vektor]]
+ * [[Pemetaan Linear]]

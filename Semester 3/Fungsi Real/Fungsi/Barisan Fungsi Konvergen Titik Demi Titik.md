@@ -5,6 +5,6 @@ $$\forall x \in X, \ \forall \varepsilon>0, \ \exists N \in \mathbb{N}\ \text{ s
 
 ***
 ## Definition Used 
- * [[Semester 3/Fungsi Real/Ruang Metrik/Ruang Metrik]]
- * [[Prerquested/Relasi dan Fungsi/Fungsi]]
- * [[Semester 3/Fungsi Real/Barisan/Barisan Konvergen (Metrik)|Barisan Konvergen (Metrik)]]
+ * [[Ruang Metrik]]
+ * [[Fungsi]]
+ * [[Barisan Konvergen (Metrik)]]
